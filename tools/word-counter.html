@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عداد الكلمات والحروف أونلاين — احسب كلمات النص فوراً | ToolsyFree</title>
+<meta name="description" content="عداد كلمات وحروف مجاني بالعربية: احسب عدد الكلمات والحروف والجمل والفقرات في أي نص فوراً، مع وقت القراءة التقريبي. يعمل داخل متصفحك بدون تسجيل.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/word-counter.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="عداد الكلمات والحروف — ToolsyFree">
+<meta property="og:description" content="احسب عدد الكلمات والحروف والجمل والفقرات في أي نص عربي فوراً، مع وقت القراءة التقريبي.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/word-counter.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"عداد الكلمات — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/word-counter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"عداد كلمات وحروف يحسب عدد الكلمات والحروف والجمل والفقرات ووقت القراءة."},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},
+{"@type":"ListItem","position":2,"name":"عداد الكلمات","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/word-counter.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل يحسب العداد النصوص العربية بشكل صحيح؟","acceptedAnswer":{"@type":"Answer","text":"نعم. الكلمات تُفصل بمسافة أو سطر جديد، وهي الطريقة المعتادة في العربية والإنجليزية. علامات الترقيم العربية مثل ؟ و ! و … تُعتبر نهاية جملة."}},
+{"@type":"Question","name":"كم كلمة في صفحة واحدة؟","acceptedAnswer":{"@type":"Answer","text":"الصفحة المطبوعة المعتادة تحتوي على نحو 250 إلى 500 كلمة حسب حجم الخط والمسافات ونوع المستند. هذه الصفحة نفسها يمكن أن تكون مرجعاً سريعاً إذا لم تكن متأكداً."}},
+{"@type":"Question","name":"هل يُحفظ النص الذي أكتبه؟","acceptedAnswer":{"@type":"Answer","text":"لا. العدّ يحدث داخل متصفحك، ولا يُرسل النص إلى أي خادم، ويختفي بمجرد إغلاق الصفحة أو الضغط على تفريغ."}}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../about.html">عن الموقع</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>عداد الكلمات
+</nav>
+
+<main class="wrap toolpage">
+  <h1>عداد الكلمات والحروف</h1>
+  <p class="lead">اكتب أو الصق أي نص، ويظهر عدد الكلمات والحروف والجمل والفقرات فوراً، مع وقت القراءة التقريبي. لا تحتاج تسجيل ولا رفع ملف.</p>
+
+  <section class="toolbox" aria-labelledby="app-h">
+    <h2 id="app-h">الصق النص هنا</h2>
+    <label class="sr" for="wordText">النص المطلوب عدّه</label>
+    <textarea class="field" id="wordText" rows="9" placeholder="اكتب أو الصق النص هنا…"></textarea>
+    <div class="result" id="wordResult">الكلمات: 0 | الحروف: 0 | الجمل: 0</div>
+    <button class="btn ghost small" id="clearBtn" type="button" style="margin-top:12px">تفريغ النص</button>
+  </section>
+
+  <div class="prose">
+    <h2>ماذا يحسب العداد؟</h2>
+    <ul>
+      <li><b>الكلمات</b>: أي جزء من النص يفصله مسافة أو سطر جديد.</li>
+      <li><b>الحروف</b>: مرتين، مرة بدون المسافات ومرة معها، لأن بعض المواقع تطلب رقماً محدداً من الحروف.</li>
+      <li><b>الجمل</b>: تُفصل بعلامات مثل النقطة وعلامة الاستفهام وعلامة التعجب، وبالسطر الجديد.</li>
+      <li><b>الفقرات والأسطر</b>: لمعرفة شكل النص قبل نشره.</li>
+      <li><b>وقت القراءة</b>: تقديري على أساس 200 كلمة في الدقيقة، وهو متوسط سرعة القراءة الهادئة.</li>
+    </ul>
+
+    <h2>متى تحتاج عداد الكلمات؟</h2>
+    <ul>
+      <li>عند كتابة مقال أو بحث له حد أدنى أو أقصى من الكلمات.</li>
+      <li>عند تجهيز وصف منتج أو منشور، للتأكد أنه لا يتجاوز الحد المسموح.</li>
+      <li>عند صياغة عنوان ووصف لصفحة موقع، حيث يُفضَّل أن يكون الوصف قصيراً وواضحاً.</li>
+      <li>عند ترجمة نص، للمقارنة بين طول النص الأصلي والنص المترجم.</li>
+      <li>عند تسجيل فيديو أو صوت، لتقدير مدة القراءة قبل التسجيل.</li>
+    </ul>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+      <details><summary>هل يحسب العداد النصوص العربية بشكل صحيح؟</summary>
+        <p>نعم. الكلمات تُفصل بمسافة أو سطر جديد، وهي الطريقة المعتادة في العربية والإنجليزية. علامات الترقيم العربية مثل ؟ و ! و … تُعتبر نهاية جملة.</p></details>
+      <details><summary>كم كلمة في صفحة واحدة؟</summary>
+        <p>الصفحة المطبوعة المعتادة تحتوي على نحو 250 إلى 500 كلمة حسب حجم الخط والمسافات ونوع المستند.</p></details>
+      <details><summary>هل يُحفظ النص الذي أكتبه؟</summary>
+        <p>لا. العدّ يحدث داخل متصفحك، ولا يُرسل النص إلى أي خادم، ويختفي بمجرد إغلاق الصفحة أو الضغط على «تفريغ النص».</p></details>
+      <details><summary>هل تُحسب الأرقام ككلمات؟</summary>
+        <p>نعم، أي رقم مفصول بمسافة يُحسب كلمة، لأن معظم أنظمة العدّ في مواقع النشر تتعامل معه بهذه الطريقة.</p></details>
+    </div>
+  </div>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><div class="ico" aria-hidden="true">🖼️</div><h3><a href="compress-image.html">ضغط الصور</a></h3><p>قلّل حجم الصور وصغّر أبعادها.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">％</div><h3><a href="percentage.html">حاسبة النسبة المئوية</a></h3><p>نسبة من رقم، أو نسبة الزيادة والانخفاض.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">🎂</div><h3><a href="age-calculator.html">حاسبة العمر</a></h3><p>عمرك بالسنوات والشهور والأيام.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">▦</div><h3><a href="qr-code.html">مولد QR Code</a></h3><p>رمز QR لأي رابط أو نص عربي.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📄</div><h3><a href="merge-pdf.html">دمج ملفات PDF</a></h3><p>اجمع عدة ملفات PDF في ملف واحد.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">المقالات والشروحات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/word-counter.js" defer></script>
+</body>
+</html>

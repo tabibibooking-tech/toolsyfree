@@ -1,47 +1,123 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ToolsyFree يقدم أدوات مجانية أونلاين لضغط الصور، دمج PDF، إنشاء QR Code، حساب العمر والنسبة المئوية وعد الكلمات. سهلة وسريعة وبدون تسجيل.">
-<meta name="robots" content="index,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ToolsyFree — أدوات مجانية أونلاين لضغط الصور ودمج PDF وحساب العمر</title>
+<meta name="description" content="أدوات مجانية أونلاين تعمل داخل متصفحك: ضغط الصور وتصغير حجمها، دمج ملفات PDF، إنشاء QR Code، حاسبة النسبة المئوية، حاسبة العمر، وعداد الكلمات. بدون تسجيل وبدون رفع ملفاتك.">
 <link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/">
-<meta property="og:type" content="website"><meta property="og:title" content="ToolsyFree — أدوات مجانية أونلاين"><meta property="og:description" content="أدوات مجانية لضغط الصور ودمج PDF وإنشاء QR Code والحسابات.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="ToolsyFree — أدوات مجانية أونلاين">
+<meta property="og:description" content="أدوات مجانية لضغط الصور ودمج PDF وإنشاء QR Code والحسابات اليومية، تعمل داخل متصفحك بدون تسجيل.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#101827"><title>ToolsyFree — أدوات مجانية أونلاين</title>
-<style>
-:root{--bg:#f4f7fb;--ink:#172033;--muted:#64748b;--brand:#635bff;--line:#e4eaf2;--card:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}header{background:#101827;color:white;padding:18px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px}.logo{font-size:23px;font-weight:900;letter-spacing:-1px}.logo span{color:#a7a3ff}header a{color:#dbe4f0;text-decoration:none;font-size:14px}.hero{background:linear-gradient(130deg,#171f35,#302b78);color:white;padding:62px 20px 54px;text-align:center}.hero h1{font-size:clamp(30px,5vw,48px);margin:0 0 14px}.hero p{color:#d6dcf2;font-size:17px;margin:0 auto 25px;max-width:650px;line-height:1.8}.search{width:min(620px,100%);padding:16px 18px;border:0;border-radius:14px;font-size:16px;outline:none}.wrap{max-width:1120px;margin:auto;padding:34px 20px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}.section-title h2{margin:0;font-size:23px}.section-title p{color:var(--muted);margin:0;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:16px}.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 20px #17203308;transition:.2s}.tool:hover{transform:translateY(-3px);box-shadow:0 12px 28px #17203312}.ico{width:46px;height:46px;border-radius:13px;background:#efefff;display:grid;place-items:center;font-size:23px;margin-bottom:13px}.tool h3{margin:0 0 7px;font-size:18px}.tool p{margin:0;color:var(--muted);font-size:14px;line-height:1.65;min-height:46px}.tool button,.action{margin-top:15px;background:var(--brand);color:white;border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}.tool button:hover,.action:hover{filter:brightness(.92)}.panel{display:none;background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:24px}.panel.show{display:block}.panel h2{margin-top:0}.field{display:block;width:100%;max-width:520px;padding:12px;border:1px solid #d8dfeb;border-radius:10px;margin:9px 0 14px;font:inherit}.result{background:#f1f3ff;border-radius:12px;padding:14px;margin-top:14px;min-height:48px;line-height:1.7}.muted{color:var(--muted);font-size:13px}.file{padding:14px;border:1px dashed #9aa6bb;border-radius:12px;max-width:520px;width:100%}footer{text-align:center;padding:30px 20px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}.hidden{display:none!important}
-</style>
-</head><body>
-<header><div class="logo">Toolsy<span>Free</span></div><nav><a href="#tools">كل الأدوات</a>　 <a href="#about">عن الموقع</a></nav></header>
-<section class="hero"><h1>أدواتك اليومية… مجاناً</h1><p>حوّل ملفاتك، اضغط صورك، واحسب أي شيء بسهولة. أدوات سريعة ومجانية بدون تسجيل أو تعقيد.</p><input id="search" class="search" placeholder="ابحث عن أداة… مثال: ضغط الصور" aria-label="ابحث عن أداة"></section>
-<main class="wrap" id="tools"><div class="section-title"><h2>استكشف الأدوات</h2><p>مجانية • سهلة • تعمل مباشرة في متصفحك</p></div>
-<div class="grid" id="grid">
-<article class="tool" data-key="image compress ضغط الصور تصغير"><div class="ico">🖼️</div><h3>ضغط الصور</h3><p>قلّل حجم صور JPG وPNG مع الحفاظ على جودة مناسبة.</p><button onclick="openTool('image')">استخدم الأداة</button></article>
-<article class="tool" data-key="word counter عداد الكلمات النص"><div class="ico">📝</div><h3>عداد الكلمات</h3><p>احسب الكلمات والحروف والجمل في أي نص فوراً.</p><button onclick="openTool('words')">استخدم الأداة</button></article>
-<article class="tool" data-key="percentage calculator النسبة المئوية"><div class="ico">％</div><h3>حاسبة النسبة المئوية</h3><p>احسب نسبة رقم من رقم أو أوجد قيمة الخصم بسهولة.</p><button onclick="openTool('percent')">استخدم الأداة</button></article>
-<article class="tool" data-key="age calculator حساب العمر"><div class="ico">🎂</div><h3>حاسبة العمر</h3><p>اعرف عمرك بالسنوات والشهور والأيام.</p><button onclick="openTool('age')">استخدم الأداة</button></article>
-<article class="tool" data-key="qr code مولد باركود رمز qr"><div class="ico">▦</div><h3>مولد QR Code</h3><p>حوّل رابطاً أو نصاً إلى رمز QR قابل للتنزيل.</p><button onclick="openTool('qr')">استخدم الأداة</button></article>
-<article class="tool" data-key="pdf merge دمج pdf ملفات"><div class="ico">📄</div><h3>دمج ملفات PDF</h3><p>اجمع عدة ملفات PDF في ملف واحد داخل متصفحك.</p><button onclick="openTool('pdf')">استخدم الأداة</button></article>
-</div>
-<section class="panel" id="panel"><div id="panelContent"></div></section>
-<section id="privacyNote" style="margin-top:38px"><h2>خصوصيتك مهمة</h2><p class="muted" style="line-height:1.9">الأدوات التي تعمل محلياً تعالج بياناتك داخل المتصفح ولا تحتاج إلى إنشاء حساب. بعض الأدوات قد تحتاج اتصالاً بالإنترنت لتحميل مكتباتها أول مرة. لا ترفع ملفاتك إلى أي مكان من خلال هذه الصفحة.</p></section>
-</main><section class="wrap" id="about"><h2>لماذا ToolsyFree؟</h2><p>مجموعة أدوات مجانية تساعدك على إنجاز المهام اليومية بسرعة ومن دون إنشاء حساب. تتم معالجة الصور وملفات PDF داخل متصفحك على جهازك، ولا نحتاج إلى رفع ملفاتك إلى خوادمنا.</p><p><a href="guides.html">شروحات ونصائح استخدام الأدوات</a></p></section>
-<section class="wrap" id="share" style="padding-top:0"><div class="tool" style="text-align:center"><h2>الأدوات المفيدة تستاهل تتشارك 🔗</h2><p>ابعت ToolsyFree لصديق ممكن يحتاج أداة مجانية وسريعة.</p><button class="action" type="button" onclick="shareToolsy()">شارك الموقع</button> <a class="action" style="display:inline-block;text-decoration:none" href="https://wa.me/?text=%D8%AC%D8%B1%D8%A8%20ToolsyFree%20%E2%80%94%20%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%3A%20https%3A%2F%2Ftabibibooking-tech.github.io%2Ftoolsyfree%2F" target="_blank" rel="noopener">شارك على واتساب</a></div></section>
-<footer><p><a href="about.html">عن ToolsyFree</a>　|　<a href="privacy.html">سياسة الخصوصية</a>　|　<a href="guides.html">المقالات والشروحات</a></p>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</footer>
-<script>
-const panel=document.getElementById('panel'),content=document.getElementById('panelContent');function openTool(type){panel.classList.add('show');let html='';if(type==='image')html=`<h2>🖼️ ضغط الصور</h2><p class="muted">اختر صورة، وحدد الجودة، ثم نزّل النسخة المضغوطة.</p><input class="file" id="imgFile" type="file" accept="image/*"><label>الجودة: <b id="qv">75%</b></label><input class="field" id="quality" type="range" min="10" max="95" value="75" style="padding:0"><button class="action" onclick="compressImage()">اضغط الصورة</button><div id="imgResult" class="result">ستظهر النتيجة هنا.</div>`;
-if(type==='words')html=`<h2>📝 عداد الكلمات</h2><textarea class="field" id="wordText" rows="7" placeholder="اكتب أو الصق النص هنا…" oninput="countWords()"></textarea><div class="result" id="wordResult">الكلمات: 0 | الحروف: 0 | الجمل: 0</div>`;
-if(type==='percent')html=`<h2>％ حاسبة النسبة المئوية</h2><label>كم يساوي الرقم من النسبة؟</label><input class="field" id="p1" type="number" placeholder="النسبة %"><label>من الرقم</label><input class="field" id="p2" type="number" placeholder="الرقم الكلي"><button class="action" onclick="calcPercent()">احسب</button><div class="result" id="pResult">النتيجة ستظهر هنا.</div>`;
-if(type==='age')html=`<h2>🎂 حاسبة العمر</h2><label>تاريخ ميلادك</label><input class="field" id="birth" type="date"><button class="action" onclick="calcAge()">احسب عمري</button><div class="result" id="ageResult">أدخل تاريخ الميلاد.</div>`;
-if(type==='qr')html=`<h2>▦ مولد QR Code</h2><input class="field" id="qrText" placeholder="اكتب رابطاً أو نصاً"><button class="action" onclick="makeQR()">إنشاء الرمز</button><div class="result" id="qrResult">سيظهر الرمز هنا.</div>`;
-if(type==='pdf')html=`<h2>📄 دمج ملفات PDF</h2><p class="muted">حدد ملفين أو أكثر لدمجها. تتم المعالجة داخل متصفحك.</p><input class="file" id="pdfFiles" type="file" accept="application/pdf" multiple><button class="action" onclick="mergePDF()">دمج وتنزيل PDF</button><div class="result" id="pdfResult">لم يتم اختيار ملفات بعد.</div>`;
-content.innerHTML=html;panel.scrollIntoView({behavior:'smooth',block:'start'});if(type==='qr')loadScript('https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js');if(type==='pdf')loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js');if(type==='image')document.getElementById('quality').oninput=e=>document.getElementById('qv').textContent=e.target.value+'%';}
-function loadScript(src){if(document.querySelector('script[src="'+src+'"]'))return;let s=document.createElement('script');s.src=src;s.onload=()=>{};s.onerror=()=>alert('تعذر تحميل المكتبة. تحقق من اتصال الإنترنت.');document.head.appendChild(s)}
-function countWords(){let t=document.getElementById('wordText').value.trim();let words=t?t.split(/\s+/).length:0;document.getElementById('wordResult').textContent=`الكلمات: ${words} | الحروف: ${t.replace(/\s/g,'').length} | الجمل: ${(t.match(/[.!؟?]+/g)||[]).length}`}
-function calcPercent(){let a=Number(document.getElementById('p1').value),b=Number(document.getElementById('p2').value);document.getElementById('pResult').textContent=b?`${a}% من ${b} = ${(a/100*b).toLocaleString('en-US',{maximumFractionDigits:4})}`:'أدخل رقماً كلياً صحيحاً.'}
-function calcAge(){let v=document.getElementById('birth').value;if(!v)return;let b=new Date(v+'T00:00:00'),n=new Date();if(b>n){document.getElementById('ageResult').textContent='تاريخ الميلاد يجب أن يكون في الماضي.';return}let y=n.getFullYear()-b.getFullYear(),m=n.getMonth()-b.getMonth(),d=n.getDate()-b.getDate();if(d<0){m--;d+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}document.getElementById('ageResult').textContent=`عمرك ${y} سنة و${m} شهر و${d} يوم.`}
-function compressImage(){let f=document.getElementById('imgFile').files[0];if(!f)return alert('اختر صورة أولاً');let q=Number(document.getElementById('quality').value)/100;let img=new Image(),url=URL.createObjectURL(f);img.onload=()=>{let c=document.createElement('canvas');c.width=img.width;c.height=img.height;c.getContext('2d').drawImage(img,0,0);c.toBlob(blob=>{let a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download='compressed-'+f.name.replace(/\.[^.]+$/,'')+'.jpg';a.textContent='تنزيل الصورة المضغوطة';document.getElementById('imgResult').innerHTML=`الحجم الأصلي: ${(f.size/1024).toFixed(1)} KB<br>الحجم الجديد: ${(blob.size/1024).toFixed(1)} KB<br>`;document.getElementById('imgResult').append(a)},'image/jpeg',q);URL.revokeObjectURL(url)};img.src=url}
-function makeQR(){let t=document.getElementById('qrText').value.trim(),r=document.getElementById('qrResult');if(!t){r.textContent='اكتب رابطاً أو نصاً أولاً.';return}r.innerHTML='';if(!window.QRCode){r.textContent='جارٍ تحميل مولد QR، حاول مرة أخرى بعد لحظة.';return}let box=document.createElement('div');r.append(box);new QRCode(box,{text:t,width:220,height:220,correctLevel:QRCode.CorrectLevel.H});setTimeout(()=>{let canvas=box.querySelector('canvas'),img=box.querySelector('img'),data=canvas?canvas.toDataURL('image/png'):(img?img.src:'');if(data){let a=document.createElement('a');a.href=data;a.download='toolsyfree-qr.png';a.textContent='تنزيل رمز QR';a.className='action';a.style.display='inline-block';a.style.textDecoration='none';r.append(document.createElement('br'),a)}},250)}
-async function mergePDF(){let files=[...document.getElementById('pdfFiles').files],r=document.getElementById('pdfResult');if(files.length<2){r.textContent='اختر ملفين PDF على الأقل.';return}if(!window.PDFLib){r.textContent='جارٍ تحميل أداة PDF، حاول مرة أخرى بعد لحظة.';return}try{let out=await PDFLib.PDFDocument.create();for(let f of files){let src=await PDFLib.PDFDocument.load(await f.arrayBuffer());let pages=await out.copyPages(src,src.getPageIndices());pages.forEach(p=>out.addPage(p))}let bytes=await out.save(),blob=new Blob([bytes],{type:'application/pdf'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='merged.pdf';a.textContent='تنزيل الملف المدمج';r.textContent='تم تجهيز الملف بنجاح: ';r.append(a)}catch(e){r.textContent='تعذر دمج الملفات. تأكد أنها ملفات PDF سليمة وغير محمية.'}}
-document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.toLowerCase();document.querySelectorAll('.tool').forEach(t=>t.classList.toggle('hidden',!t.dataset.key.includes(q)&&!t.innerText.toLowerCase().includes(q))) });document.getElementById('year').textContent=new Date().getFullYear();\nasync function shareToolsy(){const data={title:'ToolsyFree — أدوات مجانية أونلاين',text:'جرّب أدوات مجانية لضغط الصور ودمج PDF والحسابات وإنشاء QR Code.',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(data.url);alert('تم نسخ رابط الموقع للمشاركة.')}catch(e){prompt('انسخ رابط الموقع:',data.url)}}}
-</script></body></html>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/","inLanguage":"ar","description":"أدوات مجانية أونلاين تعمل داخل المتصفح: ضغط الصور، دمج PDF، إنشاء QR Code، حاسبة النسبة المئوية، حاسبة العمر، وعداد الكلمات."}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="index.html" aria-current="page">كل الأدوات</a>
+    <a href="guides.html">شروحات</a>
+    <a href="about.html">عن الموقع</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>أدواتك اليومية… مجاناً</h1>
+  <p>حوّل ملفاتك، اضغط صورك، واحسب أي شيء بسهولة. أدوات سريعة ومجانية بدون تسجيل أو تعقيد.</p>
+  <label class="sr" for="search">ابحث عن أداة</label>
+  <input id="search" class="search" type="search" placeholder="ابحث عن أداة… مثال: ضغط الصور" autocomplete="off">
+</section>
+
+<main class="wrap" id="tools">
+  <div class="section-title">
+    <h2>استكشف الأدوات</h2>
+    <p>مجانية • سهلة • تعمل مباشرة في متصفحك</p>
+  </div>
+
+  <div class="grid" id="grid">
+    <article class="tool" data-key="image compress ضغط الصور تصغير حجم صورة صور jpg png webp">
+      <div class="ico" aria-hidden="true">🖼️</div>
+      <h3><a href="tools/compress-image.html">ضغط الصور</a></h3>
+      <p>قلّل حجم صور JPG وPNG، صغّر الأبعاد، أو أوصل الصورة لحجم معيّن بالكيلوبايت مع الحفاظ على الخلفية الشفافة.</p>
+      <a class="btn" href="tools/compress-image.html">استخدم الأداة</a>
+    </article>
+
+    <article class="tool" data-key="word counter عداد الكلمات الحروف النص عدد">
+      <div class="ico" aria-hidden="true">📝</div>
+      <h3><a href="tools/word-counter.html">عداد الكلمات</a></h3>
+      <p>احسب الكلمات والحروف والجمل والفقرات في أي نص فوراً، مع وقت القراءة التقريبي.</p>
+      <a class="btn" href="tools/word-counter.html">استخدم الأداة</a>
+    </article>
+
+    <article class="tool" data-key="percentage calculator النسبة المئوية حساب خصم نسبة">
+      <div class="ico" aria-hidden="true">％</div>
+      <h3><a href="tools/percentage.html">حاسبة النسبة المئوية</a></h3>
+      <p>احسب نسبة رقم من رقم، أو نسبة رقم إلى رقم آخر، أو نسبة الزيادة والانخفاض.</p>
+      <a class="btn" href="tools/percentage.html">استخدم الأداة</a>
+    </article>
+
+    <article class="tool" data-key="age calculator حساب العمر تاريخ ميلاد">
+      <div class="ico" aria-hidden="true">🎂</div>
+      <h3><a href="tools/age-calculator.html">حاسبة العمر</a></h3>
+      <p>اعرف عمرك بالسنوات والشهور والأيام، وإجمالي الأيام، وكم بقي لعيد ميلادك.</p>
+      <a class="btn" href="tools/age-calculator.html">استخدم الأداة</a>
+    </article>
+
+    <article class="tool" data-key="qr code مولد باركود رمز qr رابط">
+      <div class="ico" aria-hidden="true">▦</div>
+      <h3><a href="tools/qr-code.html">مولد QR Code</a></h3>
+      <p>حوّل رابطاً أو نصاً عربياً إلى رمز QR جاهز للتنزيل بصيغة PNG أو SVG.</p>
+      <a class="btn" href="tools/qr-code.html">استخدم الأداة</a>
+    </article>
+
+    <article class="tool" data-key="pdf merge دمج pdf ملفات مستندات">
+      <div class="ico" aria-hidden="true">📄</div>
+      <h3><a href="tools/merge-pdf.html">دمج ملفات PDF</a></h3>
+      <p>اجمع عدة ملفات PDF في ملف واحد بالترتيب الذي تختاره، داخل متصفحك.</p>
+      <a class="btn" href="tools/merge-pdf.html">استخدم الأداة</a>
+    </article>
+  </div>
+
+  <p class="result hidden" id="noResults">لا توجد أداة بهذا الاسم. جرّب كلمة أخرى مثل «PDF» أو «عمر».</p>
+
+  <section id="privacyNote" style="margin-top:38px">
+    <h2>خصوصيتك مهمة</h2>
+    <p class="muted" style="line-height:1.9">كل الأدوات تعمل داخل متصفحك. الصور وملفات PDF التي تختارها تُعالَج على جهازك ولا تُرفع إلى أي خادم. لا يوجد حساب ولا تسجيل، ولا نحتفظ بأي ملف.</p>
+  </section>
+</main>
+
+<section class="wrap" id="about">
+  <h2>لماذا ToolsyFree؟</h2>
+  <p>مجموعة أدوات مجانية تساعدك على إنجاز المهام اليومية بسرعة ومن دون إنشاء حساب. كل أداة لها صفحة مستقلة، حتى تصل إليها بسهولة وتحتفظ بها في المفضلة.</p>
+  <p><a href="guides.html">شروحات ونصائح استخدام الأدوات</a></p>
+</section>
+
+<section class="wrap" id="share" style="padding-top:0">
+  <div class="share-card">
+    <h2>الأدوات المفيدة تستاهل تتشارك 🔗</h2>
+    <p class="muted">ابعت ToolsyFree لصديق ممكن يحتاج أداة مجانية وسريعة.</p>
+    <button class="btn" id="shareBtn" type="button">شارك الموقع</button>
+    <a class="btn secondary" href="https://wa.me/?text=%D8%AC%D8%B1%D8%A8%20ToolsyFree%20%E2%80%94%20%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%3A%20https%3A%2F%2Ftabibibooking-tech.github.io%2Ftoolsyfree%2F" target="_blank" rel="noopener">شارك على واتساب</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="row"><a href="about.html">عن ToolsyFree</a> | <a href="privacy.html">سياسة الخصوصية</a> | <a href="guides.html">المقالات والشروحات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

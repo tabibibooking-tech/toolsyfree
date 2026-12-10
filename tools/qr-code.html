@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولد QR Code مجاني — أنشئ رمز QR لرابط أو نص عربي | ToolsyFree</title>
+<meta name="description" content="أنشئ رمز QR مجاناً لأي رابط أو نص عربي، ونزّله صورة PNG أو ملف SVG جاهز للطباعة. يعمل داخل متصفحك بدون تسجيل.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/qr-code.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="مولد QR Code — ToolsyFree">
+<meta property="og:description" content="أنشئ رمز QR لأي رابط أو نص عربي ونزّله بصيغة PNG أو SVG.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/qr-code.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"مولد QR Code — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/qr-code.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"مولد رموز QR يدعم النص العربي وينتج صور PNG وملفات SVG."},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},
+{"@type":"ListItem","position":2,"name":"مولد QR Code","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/qr-code.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل يدعم الرمز النصوص العربية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. النص يُرمَّز بترميز UTF-8، وهو ما تقرأه كاميرات الهواتف بشكل صحيح. بدون هذا الترميز تظهر الحروف العربية مشوّهة عند المسح."}},
+{"@type":"Question","name":"هل تنتهي صلاحية رمز QR؟","acceptedAnswer":{"@type":"Answer","text":"لا. الرمز يحتوي النص أو الرابط نفسه، ولا ينتهي. لكن إذا كان الرابط نفسه توقف عن العمل أو تغيّر محتواه، فلن يفتح الرمز شيئاً."}},
+{"@type":"Question","name":"ما أفضل حجم للطباعة؟","acceptedAnswer":{"@type":"Answer","text":"اترك هامشاً أبيض حول الرمز كما هو في الملف، واطبعه بعرض لا يقل عن 2 سم للاستخدام القريب، وأكبر من ذلك للملصقات واللوحات. الأفضل أن يكون ملف SVG عند الطباعة لأنه لا يفقد وضوحه بأي حجم."}}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../about.html">عن الموقع</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>مولد QR Code
+</nav>
+
+<main class="wrap toolpage">
+  <h1>مولد QR Code</h1>
+  <p class="lead">اكتب رابطاً أو نصاً عربياً، ويظهر الرمز فوراً. نزّله صورة PNG أو ملف SVG للطباعة، واختبره بكاميرا الهاتف قبل النشر.</p>
+
+  <section class="toolbox" aria-labelledby="app-h">
+    <h2 id="app-h">أنشئ رمزك</h2>
+    <label class="lbl" for="qrText">الرابط أو النص<small>يدعم العربية والإنجليزية والأرقام</small></label>
+    <textarea class="field" id="qrText" rows="3" placeholder="https://example.com">https://tabibibooking-tech.github.io/toolsyfree/</textarea>
+
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="qrEc">مستوى التصحيح<small>الأعلى يقرأ أفضل مع الخدوش أو الطباعة الضعيفة</small></label>
+        <select class="field" id="qrEc">
+          <option value="L">منخفض (L) — بيانات أكثر</option>
+          <option value="M" selected>متوسط (M) — الموصى به</option>
+          <option value="Q">مرتفع (Q)</option>
+          <option value="H">أقصى (H) — للنشر المطبوع</option>
+        </select>
+      </div>
+      <div>
+        <label class="lbl" for="qrSize">حجم صورة PNG</label>
+        <select class="field" id="qrSize">
+          <option value="256">256 بكسل</option>
+          <option value="512" selected>512 بكسل</option>
+          <option value="1024">1024 بكسل</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="preview">
+      <figure>
+        <div id="qrCanvas"></div>
+        <figcaption id="qrMeta"></figcaption>
+      </figure>
+    </div>
+
+    <div class="result" id="qrResult">اكتب رابطاً أو نصاً ليظهر الرمز.</div>
+    <div>
+      <a class="btn hidden" id="dlPng" href="#" download="toolsyfree-qr.png">تنزيل PNG</a>
+      <a class="btn secondary hidden" id="dlSvg" href="#" download="toolsyfree-qr.svg">تنزيل SVG للطباعة</a>
+    </div>
+  </section>
+
+  <div class="prose">
+    <h2>أين تستخدم رمز QR؟</h2>
+    <ul>
+      <li>على منيو مطعم أو كافيه، ليفتح الزبون القائمة على هاتفه.</li>
+      <li>على كارت العمل أو الملصق، ليفتح رابط موقعك أو حسابك.</li>
+      <li>على منشور أو بانر، لتوصيل الزائر لصفحة تسجيل أو عرض.</li>
+      <li>داخل الفصل أو المحاضرة، لفتح رابط اختبار أو ملف.</li>
+      <li>على منتج أو عبوة، لفتح صفحة الشرح أو الضمان.</li>
+    </ul>
+
+    <h2>نصائح قبل الطباعة</h2>
+    <ul>
+      <li>اطبع ملف SVG إذا كنت تكبّر الرمز، لأنه لا يتحول إلى بكسلات مهما كبّرته.</li>
+      <li>لا تقص الهامش الأبيض حول الرمز، فهو جزء من طريقة قراءته.</li>
+      <li>استخدم لوناً داكناً للرمز وخلفية فاتحة. العكس يمنع كثير من الكاميرات من قراءته.</li>
+      <li>اختبر الرمز بكاميرا هاتف من مسافة قريبة وبعيدة قبل الطباعة بكميات.</li>
+      <li>كلما زاد مستوى التصحيح، صار الرمز أكثر تحملاً للطباعة الضعيفة، لكنه يحتاج مساحة أكبر للنص الطويل.</li>
+    </ul>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+      <details><summary>هل يدعم الرمز النصوص العربية؟</summary>
+        <p>نعم. النص يُرمَّز بترميز UTF-8، وهو ما تقرأه كاميرات الهواتف بشكل صحيح. بدون هذا الترميز تظهر الحروف العربية مشوّهة عند المسح.</p></details>
+      <details><summary>هل تنتهي صلاحية رمز QR؟</summary>
+        <p>لا. الرمز يحتوي النص أو الرابط نفسه، ولا ينتهي. لكن إذا توقف الرابط عن العمل أو تغيّر محتواه، فلن يفتح الرمز شيئاً.</p></details>
+      <details><summary>ما أفضل حجم للطباعة؟</summary>
+        <p>اترك الهامش الأبيض كما هو، واطبعه بعرض لا يقل عن ٢ سم للاستخدام القريب، وأكبر من ذلك للملصقات واللوحات. الأفضل أن تستخدم ملف SVG عند الطباعة لأنه لا يفقد وضوحه بأي حجم.</p></details>
+      <details><summary>الرمز لا يُقرأ، ما السبب؟</summary>
+        <p>غالباً النص طويل جداً بالنسبة للمساحة، أو الطباعة صغيرة، أو التباين ضعيف. جرّب تقصير الرابط، أو زيادة الحجم المطبوع، أو اختيار مستوى تصحيح أعلى.</p></details>
+    </div>
+  </div>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><div class="ico" aria-hidden="true">🖼️</div><h3><a href="compress-image.html">ضغط الصور</a></h3><p>قلّل حجم الصور وصغّر أبعادها.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📝</div><h3><a href="word-counter.html">عداد الكلمات</a></h3><p>عدد الكلمات والحروف والجمل في أي نص.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">％</div><h3><a href="percentage.html">حاسبة النسبة المئوية</a></h3><p>نسبة من رقم، أو نسبة الزيادة والانخفاض.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">🎂</div><h3><a href="age-calculator.html">حاسبة العمر</a></h3><p>عمرك بالسنوات والشهور والأيام.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📄</div><h3><a href="merge-pdf.html">دمج ملفات PDF</a></h3><p>اجمع عدة ملفات PDF في ملف واحد.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">المقالات والشروحات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/vendor/qrcode-generator.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/qr-code.js" defer></script>
+</body>
+</html>
