@@ -49,7 +49,8 @@
       var li = document.createElement('li');
       var name = document.createElement('span');
       name.className = 'name';
-      name.textContent = (i + 1) + '. ' + item.file.name;
+      // isolate the file name's direction so the order number cannot merge into a Latin name
+      name.textContent = (i + 1) + '. \u2068' + item.file.name + '\u2069';
       var size = document.createElement('span');
       size.className = 'size';
       size.textContent = kb(item.file.size) + ' · ' + (item.kind === 'pdf' ? 'PDF' : 'صورة');
