@@ -1,0 +1,20 @@
+# SEO log: one line per week
+
+`docs/seo-playbook.md` asks for five numbers every week: indexed pages, impressions, clicks, and the best query with its position. Four weeks of that shows whether the articles or the tool pages are doing the work.
+
+Search Console is **not verified yet**. Week 0 of the playbook needs the owner's Google account: add the URL-prefix property, drop Google's verification file at the repo root, then submit `sitemap.xml`. Until that exists there are no impressions or clicks to read, so the first rows below are honest about it instead of inventing numbers.
+
+| Week | Date | Indexed | Impressions | Clicks | Best query + position | What changed that week |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-12 | unknown (no Search Console) | — | — | — | Two articles published in Arabic with English twins (5 new URLs, sitemap 41 → 46). 17 page titles cut to under 60 characters. English site given an articles hub and an Articles link in every nav and footer. |
+
+## What is measurable without Search Console
+
+- **Sitemap URL count.** 46 after this week. Every URL resolves to a real file; the checker that verifies this lives in the weekly routine.
+- **Live status.** Every page returns 200 on GitHub Pages.
+- **Referrer counter.** `assets/hits.js` writes `slug__channel` keys to a free hit counter. It shows which channel sent a visitor, not how many people searched. Read it when a distribution post goes out.
+
+## Blocked on the owner
+
+1. **Search Console verification** (Google, then Bing Webmaster Tools which imports it in one click). This is the one thing that turns the rest of the playbook from guesswork into measurement.
+2. **A distribution post.** Playbook step 5 asks for one post a week where Arabic speakers ask questions. That is a public message in the owner's name, so it needs his words or his go-ahead before it goes out.
