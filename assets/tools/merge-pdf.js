@@ -50,12 +50,9 @@
       var name = document.createElement('span');
       name.className = 'name';
       name.textContent = (i + 1) + '. ' + item.file.name;
-      var badge = document.createElement('span');
-      badge.className = 'badge';
-      badge.textContent = item.kind === 'pdf' ? 'PDF' : 'صورة';
       var size = document.createElement('span');
       size.className = 'size';
-      size.textContent = kb(item.file.size);
+      size.textContent = kb(item.file.size) + ' · ' + (item.kind === 'pdf' ? 'PDF' : 'صورة');
 
       var btns = document.createElement('span');
       btns.className = 'btns';
@@ -100,7 +97,6 @@
       btns.appendChild(del);
 
       li.appendChild(name);
-      li.appendChild(badge);
       li.appendChild(size);
       li.appendChild(btns);
       list.appendChild(li);
