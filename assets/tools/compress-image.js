@@ -169,6 +169,15 @@
           finalCanvas = smallest.canvas;
           shortfall = true;
         }
+        // A re-encoded PNG can still come out bigger than the file we started with,
+        // even when the original already meets the target. Never hand back a bigger file.
+        if (blob.size >= job.file.size) {
+          blob = job.file;
+          finalCanvas = drawScaled(job.bitmap, job.w, job.h, !keepAlpha);
+          shortfall = false;
+          exact = true;
+          qualityPassthrough = true;
+        }
       } else {
         var q = Number(quality.value) / 100;
         finalCanvas = drawScaled(job.bitmap, dims.w, dims.h, !keepAlpha);
