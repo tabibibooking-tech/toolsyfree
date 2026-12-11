@@ -14,6 +14,22 @@ Search Console is **not verified yet**. Week 0 of the playbook needs the owner's
 - **Live status.** Every page returns 200 on GitHub Pages.
 - **Referrer counter.** `assets/hits.js` writes `slug__channel` keys to a free hit counter. It shows which channel sent a visitor, not how many people searched. Read it when a distribution post goes out.
 
+## Referrer counter snapshot (2026-12-12, 01:32 EET)
+
+`assets/hits.js` writes one key per page and channel to a free counter, so these are visits, not searches. "direct" means no referrer, or a referrer the script does not recognise. My own checks today are inside these numbers, so read them as a rough shape, not a measurement.
+
+| Page | Channel | Visits |
+|---|---|---|
+| home | direct | 14 |
+| tools/merge-pdf | direct | 7 |
+| tools/percentage | direct | 3 |
+| en/tools/compress-image | direct | 3 |
+| articles | direct | 2 |
+| tools/compress-image | internal | 1 |
+| tools/qr-code | direct | 1 |
+
+Two things this already says: every visit so far is direct or internal, so no search engine has sent anyone yet, and the merge-PDF page is the most opened tool page after the home page.
+
 ## Blocked on the owner
 
 1. **Search Console verification** (Google, then Bing Webmaster Tools which imports it in one click). This is the one thing that turns the rest of the playbook from guesswork into measurement.
