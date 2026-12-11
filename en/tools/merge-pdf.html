@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merge PDF files and photos into one document, free and in your browser</title>
+<meta name="description" content="Combine several PDFs and photos into a single file, in the order you choose. Each photo becomes a page. Nothing is uploaded: the merge runs in your browser.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/merge-pdf.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/merge-pdf.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/merge-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/merge-pdf.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Merge PDFs and photos — ToolsyFree">
+<meta property="og:description" content="Several PDFs and images into one file, in the order you pick, without uploading anything.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/merge-pdf.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Merge PDFs — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/merge-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Merges several PDF files and images into one document in the browser, in a chosen order."},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},
+{"@type":"ListItem","position":2,"name":"Merge PDFs","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/merge-pdf.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are the PDFs uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The merge runs in your browser, the files are never sent to a server, and the merged file is built on your device."}},
+{"@type":"Question","name":"Why is one PDF refused?","acceptedAnswer":{"@type":"Answer","text":"Most often the file is password protected or damaged. Remove it from the list, or open it in a PDF reader and save a copy without the password first."}},
+{"@type":"Question","name":"Can I mix photos with PDFs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add images and PDFs to the same list and each image becomes a page where it sits in the order. The page order inside each PDF stays as it was."}}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../about.html">About</a>
+    <a href="../../index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Merge PDFs
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Merge PDFs and photos into one file</h1>
+  <p class="lead">Choose PDFs and images, put them in the order you want, and download a single file. Each photo becomes a page, and the whole job runs in your browser: no file is uploaded.</p>
+
+  <section class="toolbox" aria-labelledby="mp-h">
+    <h2 id="mp-h">Choose PDFs or images</h2>
+    <label class="lbl" for="pdfFiles">Files<small>PDF, JPG, PNG, WebP or HEIC. You can add them in several goes</small></label>
+    <input class="file" id="pdfFiles" type="file" accept="application/pdf,.pdf,image/jpeg,.jpg,.jpeg,image/png,.png,image/webp,.webp,image/heic,.heic,image/heif,.heif" multiple>
+
+    <ul class="filelist" id="pdfList" aria-live="polite"></ul>
+
+    <button class="btn" id="mergeBtn" type="button" disabled>Merge and download</button>
+    <button class="btn ghost small" id="clearBtn" type="button" disabled>Clear the list</button>
+    <div class="result" id="pdfResult">No files chosen yet. Pick two or more files, or an image and a PDF.</div>
+  </section>
+
+  <div class="prose">
+    <h2>Three steps</h2>
+    <ol>
+      <li>Choose the files: PDFs and images together. Pick several at once or add them in batches.</li>
+      <li>Reorder with the arrows beside each file. That order is the page order in the result, and each image takes one page in its place.</li>
+      <li>Press merge and download. The number of pages in the merged file is shown before you save it.</li>
+    </ol>
+
+    <h2>Why merge at all</h2>
+    <ul>
+      <li>Putting the papers an application asks for into one file for a portal or an email.</li>
+      <li>Keeping a month of invoices or receipts in one document.</li>
+      <li>Joining lecture pages or a report into one file to send round.</li>
+      <li>Combining scans that came from more than one device.</li>
+      <li>Adding a photo of a receipt, a certificate or an ID to a PDF before uploading it.</li>
+    </ul>
+
+    <h2>Limits worth knowing</h2>
+    <ul>
+      <li>Password-protected PDFs are not merged. Open them and save a copy without the password first.</li>
+      <li>Images: JPG, PNG and WebP, plus HEIC if your browser can read it. Other formats are refused and named.</li>
+      <li>Each image becomes an A4 page in the image's own orientation with a white margin. Very large images are scaled down first so the file stays a sensible size.</li>
+      <li>The merge keeps pages as they are. It does not reorder, rotate or recompress them.</li>
+      <li>Many large files take longer, especially on a phone.</li>
+      <li>Keep the originals until you have checked the merged file.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>Are my files uploaded?</summary>
+        <p>No. The merge happens in your browser. Nothing is sent to a server and the result is created on your device.</p></details>
+      <details><summary>Why is a PDF refused?</summary>
+        <p>Usually because it is password protected or damaged. Take it out of the list and try again without it, or save an unprotected copy from a PDF reader first.</p></details>
+      <details><summary>Does the page order change?</summary>
+        <p>No. Pages are added in the order the files appear in the list, and inside each PDF in its original order.</p></details>
+      <details><summary>Can I mix photos and PDFs?</summary>
+        <p>Yes. Add both to the same list. Each photo becomes one page in its position, and the pages inside each PDF stay together and in order.</p></details>
+      <details><summary>Why will a HEIC photo from an iPhone not load?</summary>
+        <p>HEIC is Apple's photo format and only some browsers read it. If yours does not, the message names the file. Convert it to JPG in the Photos app or in the camera settings, then try again.</p></details>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:26px"><a href="../guides/merge-pdf.html">Full guide: merging several PDFs into one file</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other ToolsyFree tools</h2>
+    <div class="grid">
+      <article class="tool"><div class="ico" aria-hidden="true">🖼️</div><h3><a href="compress-image.html">Compress an image</a></h3><p>Smaller JPG, PNG and WebP files.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📝</div><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and reading time.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">％</div><h3><a href="percentage.html">Percentage calculator</a></h3><p>Discounts and percent change.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">🎂</div><h3><a href="age-calculator.html">Age calculator</a></h3><p>Age in years, months and days.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">▦</div><h3><a href="qr-code.html">QR code generator</a></h3><p>QR codes that carry Arabic text.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../index.html">English</a> | <a href="../guides.html">Guides</a> | <a href="../about.html">About</a> | <a href="../../index.html" lang="ar" hreflang="ar">العربية</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/vendor/pdf-lib.min.js" defer></script>
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/merge-pdf.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

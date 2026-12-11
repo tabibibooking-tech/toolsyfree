@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to make a QR code and test it before printing | ToolsyFree</title>
+<meta name="description" content="Choosing the correction level, PNG against SVG, how much text fits, and how to scan a code before you print a run.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/guides/qr-code.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/guides/qr-code.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/guides/qr-code.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/guides/qr-code.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to make a QR code and test it">
+<meta property="og:description" content="Choosing the correction level, PNG against SVG, how much text fits, and how to scan a code before you print a run.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/guides/qr-code.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"How to make a QR code and test it","description":"Choosing the correction level, PNG against SVG, how much text fits, and how to scan a code before you print a run.","inLanguage":"en","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":"https://tabibibooking-tech.github.io/toolsyfree/en/guides/qr-code.html","author":{"@type":"Organization","name":"ToolsyFree"},"publisher":{"@type":"Organization","name":"ToolsyFree"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},
+{"@type":"ListItem","position":2,"name":"Guides","item":"https://tabibibooking-tech.github.io/toolsyfree/en/guides.html"},
+{"@type":"ListItem","position":3,"name":"QR code generator","item":"https://tabibibooking-tech.github.io/toolsyfree/en/guides/qr-code.html"}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html" aria-current="page">Guides</a>
+    <a href="../about.html">About</a>
+    <a href="../../index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span><a href="../guides.html">Guides</a><span>›</span>QR code generator
+</nav>
+
+<main class="wrap narrow">
+<h1>How to make a QR code and test it</h1>
+<p class="lead">A QR code is easy to generate and easy to get wrong at the printer. Five minutes of testing saves a print run.</p>
+<div class="prose">
+<h2>The four settings that matter</h2>
+<ul>
+<li><b>The content.</b> A link, a line of text, a phone number. Shorter content means fewer modules, which means it scans from further away.</li>
+<li><b>Error correction.</b> L, M, Q, H. Higher levels survive scratches, folds and cheap printing but fit less text in the same area. M is the sensible default; use H for anything printed and handled.</li>
+<li><b>The output format.</b> PNG for a screen, SVG for print. An SVG stays sharp at any size because it is a drawing, not a grid of pixels.</li>
+<li><b>The quiet zone.</b> The white margin around the code is part of it. Cutting it off is the most common reason a printed code will not scan.</li>
+</ul>
+
+<h2>Test it, then print</h2>
+<ol>
+<li>Scan the code on the screen with a phone camera, from close and from about a metre.</li>
+<li>Print one copy at the final size and scan that. Screens are far more forgiving than paper.</li>
+<li>Check that the link opens the page you meant, on mobile data and not only on your home wifi.</li>
+<li>Only then print the run.</li>
+</ol>
+
+<h2>Arabic text</h2>
+<p>A QR code holds bytes, and the scanner decides how to read them. Encode the text as UTF-8 and Arabic arrives intact. Some older generators wrote one byte per character, which is why scanned Arabic used to come out as symbols.</p>
+
+<h2>When it will not scan</h2>
+<p>Almost always one of three things: too much text for the printed size, too small a print, or weak contrast. Dark code on a light background, never the reverse. If the code sits on a coloured surface, print the white box with it.</p>
+
+<p><a class="btn" href="../tools/qr-code.html">Open the QR generator</a></p>
+</div>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../index.html">English</a> | <a href="../guides.html">Guides</a> | <a href="../about.html">About</a> | <a href="../../index.html" lang="ar" hreflang="ar">العربية</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

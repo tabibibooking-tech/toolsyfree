@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compress an image — down to 200 KB, keeping transparent backgrounds</title>
+<meta name="description" content="Compress a JPG, PNG or WebP in your browser: shrink the dimensions, lower the quality, or hit a target size such as 200 KB for a form that sets a limit.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/compress-image.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/compress-image.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/compress-image.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/compress-image.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Compress an image — ToolsyFree">
+<meta property="og:description" content="Shrink an image by quality, by dimensions or to a target size in kilobytes, without losing a transparent background.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/compress-image.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Compress an image — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/compress-image.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Compresses JPG, PNG and WebP images in the browser by quality, by maximum dimensions or to a target file size in kilobytes."},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},
+{"@type":"ListItem","position":2,"name":"Compress an image","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/compress-image.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does compression lose quality?","acceptedAnswer":{"@type":"Answer","text":"It depends on the settings. Reducing the dimensions removes detail, and lowering quality shows in formats such as JPG. Start at 75% and go lower only if you need a smaller file."}},
+{"@type":"Question","name":"Does a transparent PNG stay transparent?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you choose PNG or WebP. JPEG has no transparency, so on JPEG the image is placed on a white background rather than a black one."}},
+{"@type":"Question","name":"Is my image uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The compression happens in your browser and the file is never sent to a server."}},
+{"@type":"Question","name":"How do I get under 200 KB?","acceptedAnswer":{"@type":"Answer","text":"Choose the target size in kilobytes and type 200. The tool lowers the quality automatically, and if that is not enough it also scales the image down and tells you it did."}}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../about.html">About</a>
+    <a href="../../index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Compress an image
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Compress an image</h1>
+  <p class="lead">Make a JPG, PNG or WebP smaller inside your browser. Shrink the dimensions, pick the quality, or set a target size in kilobytes, and keep a transparent background where the format allows it.</p>
+
+  <section class="toolbox" aria-labelledby="ci-h">
+    <h2 id="ci-h">Compress your image</h2>
+    <p class="muted">The image is processed on your device and is not uploaded anywhere.</p>
+    <label class="lbl" for="imgFile">Choose an image<small>JPG, PNG or WebP</small></label>
+    <input class="file" id="imgFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+    <p class="note hidden" id="origInfo"></p>
+
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="maxW">Maximum width<small>In pixels. Leave empty to keep the width</small></label>
+        <input class="field" id="maxW" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 1200">
+      </div>
+      <div>
+        <label class="lbl" for="maxH">Maximum height<small>In pixels. Leave empty to keep the height</small></label>
+        <input class="field" id="maxH" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 1200">
+      </div>
+      <div>
+        <label class="lbl" for="format">Output format</label>
+        <select class="field" id="format">
+          <option value="auto">Same as the original</option>
+          <option value="image/jpeg">JPG — smallest file</option>
+          <option value="image/png">PNG — keeps transparency</option>
+          <option value="image/webp">WebP — small, with transparency</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="radio-row">
+      <label><input type="radio" name="mode" value="quality" checked> By quality</label>
+      <label><input type="radio" name="mode" value="target"> Target size in kilobytes</label>
+    </div>
+
+    <div id="qualityWrap">
+      <label class="lbl" for="quality">Quality: <b id="qv">75%</b></label>
+      <input id="quality" type="range" min="10" max="95" value="75" step="1">
+    </div>
+
+    <div id="targetWrap" class="hidden">
+      <label class="lbl" for="targetKB">Target size<small>In kilobytes. 200 for a limit of 200 KB</small></label>
+      <input class="field" id="targetKB" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 200">
+    </div>
+
+    <button class="btn" id="goBtn" type="button">Compress the image</button>
+    <div class="result" id="imgResult">Choose an image from your device to see the result here.</div>
+    <div class="preview hidden" id="preview">
+      <figure>
+        <img id="previewImg" alt="Preview of the compressed image">
+        <figcaption id="previewCap"></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="prose">
+    <h2>Three steps</h2>
+    <ol>
+      <li>Pick the image. Its dimensions and original size appear straight away.</li>
+      <li>Set what you need: maximum width or height, the output format, and the quality or the target size in kilobytes.</li>
+      <li>Press download and save the new copy. The original file stays untouched on your device.</li>
+    </ol>
+
+    <h2>Why you end up needing this</h2>
+    <ul>
+      <li>A job application or a government portal that caps uploads at a few hundred kilobytes.</li>
+      <li>Photos sent on WhatsApp or by email, where a smaller file arrives faster and uses less data.</li>
+      <li>A shop or a website where large images slow the page down.</li>
+      <li>A photo of a document taken on a phone, at several times the size anyone needs.</li>
+    </ul>
+
+    <h2>Choosing the format</h2>
+    <ul>
+      <li><b>JPG</b>: the smallest file for photographs, but no transparency.</li>
+      <li><b>PNG</b>: keeps transparency and sharp text, usually a larger file.</li>
+      <li><b>WebP</b>: often smaller than both and supports transparency, though older software may not open it.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>Does the image lose quality?</summary>
+        <p>It depends on the settings. Shrinking the dimensions removes detail by definition, and lowering the quality shows in formats that throw data away, such as JPG. Start at 75% and only go lower if the file is still too big.</p></details>
+      <details><summary>Will a transparent background survive?</summary>
+        <p>Yes, on PNG and WebP. JPEG cannot store transparency, so on JPEG the image is placed on a white background instead of turning black.</p></details>
+      <details><summary>Is the photo uploaded?</summary>
+        <p>No. The work happens inside your browser. The file never leaves your device and nothing is stored on a server.</p></details>
+      <details><summary>How do I reach exactly 200 KB?</summary>
+        <p>Choose the target size mode and type 200. The tool searches for the highest quality that fits, and if quality alone cannot get there it scales the image down as well and says so in the result.</p></details>
+      <details><summary>Are photos from a phone rotated correctly?</summary>
+        <p>Yes. The tool reads the orientation stored by the camera and applies it before compressing, so the result is not sideways.</p></details>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:26px"><a href="../guides/compress-image.html">Full guide: compressing an image without visible loss</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other ToolsyFree tools</h2>
+    <div class="grid">
+      <article class="tool"><div class="ico" aria-hidden="true">📝</div><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and reading time.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">％</div><h3><a href="percentage.html">Percentage calculator</a></h3><p>Discounts and percent change.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">🎂</div><h3><a href="age-calculator.html">Age calculator</a></h3><p>Age in years, months and days.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">▦</div><h3><a href="qr-code.html">QR code generator</a></h3><p>QR codes that carry Arabic text.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📄</div><h3><a href="merge-pdf.html">Merge PDFs</a></h3><p>Several files into one, in your order.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../index.html">English</a> | <a href="../guides.html">Guides</a> | <a href="../about.html">About</a> | <a href="../../index.html" lang="ar" hreflang="ar">العربية</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/compress-image.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

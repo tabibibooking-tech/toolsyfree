@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Percentage calculator — percentage of a number, share of a total, and percent change</title>
+<meta name="description" content="Free percentage calculator: a percentage of a number, one number as a percentage of another, and the increase or decrease between two values, with the working shown.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/percentage.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/percentage.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/percentage.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/percentage.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Percentage calculator — ToolsyFree">
+<meta property="og:description" content="Three cases in one page: a percentage of a number, a share of a total, and percent change, with the working shown.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/percentage.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Percentage calculator — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/percentage.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Percentage calculator with three modes: a percentage of a number, one number as a percentage of another, and percentage increase or decrease."},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},
+{"@type":"ListItem","position":2,"name":"Percentage calculator","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/percentage.html"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I work out a discount?","acceptedAnswer":{"@type":"Answer","text":"Use the first mode: type the discount in the percentage box and the price in the number box. The result is the discount amount, and the line under it is the price after the discount."}},
+{"@type":"Question","name":"How do I find the percentage change between two numbers?","acceptedAnswer":{"@type":"Answer","text":"Use the third mode: type the old value and the new value. A positive result is an increase, a negative one is a decrease."}},
+{"@type":"Question","name":"Does it accept Arabic-Indic digits?","acceptedAnswer":{"@type":"Answer","text":"Yes. The calculator converts ٠١٢٣ and the Arabic decimal separator automatically."}}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../about.html">About</a>
+    <a href="../../index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Percentage calculator
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Percentage calculator</h1>
+  <p class="lead">Three cases in one page: a percentage of a number, one number as a percentage of another, and the increase or decrease between two values. The answer updates as you type, with the working underneath.</p>
+
+  <section class="toolbox" aria-labelledby="pct1">
+    <h2 id="pct1">1. A percentage of a number</h2>
+    <p class="muted">Example: 20% of 1,500, or the discount on a price.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="p1a">Percentage %</label>
+        <input class="field" id="p1a" type="text" inputmode="decimal" placeholder="20">
+      </div>
+      <div>
+        <label class="lbl" for="p1b">Of the number</label>
+        <input class="field" id="p1b" type="text" inputmode="decimal" placeholder="1500">
+      </div>
+    </div>
+    <div class="result" id="p1res">Type a percentage and a number to see the result.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="pct2">
+    <h2 id="pct2">2. One number as a percentage of another</h2>
+    <p class="muted">Example: 30 out of 200 is 15%.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="p2a">The part</label>
+        <input class="field" id="p2a" type="text" inputmode="decimal" placeholder="30">
+      </div>
+      <div>
+        <label class="lbl" for="p2b">The whole</label>
+        <input class="field" id="p2b" type="text" inputmode="decimal" placeholder="200">
+      </div>
+    </div>
+    <div class="result" id="p2res">Type the part and the whole.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="pct3">
+    <h2 id="pct3">3. Increase or decrease</h2>
+    <p class="muted">Example: from 200 to 250 is a 25% increase.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="p3a">Old value</label>
+        <input class="field" id="p3a" type="text" inputmode="decimal" placeholder="200">
+      </div>
+      <div>
+        <label class="lbl" for="p3b">New value</label>
+        <input class="field" id="p3b" type="text" inputmode="decimal" placeholder="250">
+      </div>
+    </div>
+    <div class="result" id="p3res">Type both values to see the change.</div>
+  </section>
+
+  <div class="prose">
+    <h2>The three formulas</h2>
+    <ul>
+      <li><b>A percentage of a number</b>: percentage ÷ 100 × number. Example: 20 ÷ 100 × 1,500 = 300.</li>
+      <li><b>A number as a percentage of another</b>: part ÷ whole × 100. Example: 30 ÷ 200 × 100 = 15%.</li>
+      <li><b>Percentage change</b>: (new − old) ÷ old × 100. Example: (250 − 200) ÷ 200 × 100 = 25%.</li>
+    </ul>
+
+    <h2>Where people use it</h2>
+    <ul>
+      <li>Working out a sale discount, and the price you actually pay.</li>
+      <li>Adding tax or a fee to an amount before you agree to it.</li>
+      <li>Comparing a pay rise or a price between two months.</li>
+      <li>Checking how much of a budget is spent, or how far a project has got.</li>
+      <li>Turning a mark or attendance figure into a percentage.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>How do I work out a discount?</summary>
+        <p>Use the first mode: the discount in the percentage box, the price in the number box. The big number is the discount, and the line under it is what you pay after it.</p></details>
+      <details><summary>Why can the whole not be zero?</summary>
+        <p>A share is the part divided by the whole, and division by zero has no meaning. Type a whole greater than zero.</p></details>
+      <details><summary>Does it take Arabic-Indic digits?</summary>
+        <p>Yes. ٠١٢٣ and the Arabic decimal separator are converted automatically, which matters if you are copying a number from an Arabic document.</p></details>
+      <details><summary>Is the calculation sent anywhere?</summary>
+        <p>No. The arithmetic happens in your browser. Nothing you type leaves the device.</p></details>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:26px"><a href="../guides/percentage.html">Full guide: working out percentages and discounts step by step</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other ToolsyFree tools</h2>
+    <div class="grid">
+      <article class="tool"><div class="ico" aria-hidden="true">🖼️</div><h3><a href="compress-image.html">Compress an image</a></h3><p>Smaller JPG, PNG and WebP files.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📝</div><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and reading time.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">🎂</div><h3><a href="age-calculator.html">Age calculator</a></h3><p>Age in years, months and days.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">▦</div><h3><a href="qr-code.html">QR code generator</a></h3><p>QR codes that carry Arabic text.</p></article>
+      <article class="tool"><div class="ico" aria-hidden="true">📄</div><h3><a href="merge-pdf.html">Merge PDFs</a></h3><p>Several files into one, in your order.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../index.html">English</a> | <a href="../guides.html">Guides</a> | <a href="../about.html">About</a> | <a href="../../index.html" lang="ar" hreflang="ar">العربية</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/percentage.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>
