@@ -55,6 +55,16 @@
     });
   }
 
+  // A decode can fail once on a file whose bytes are still settling (some
+  // browsers hand over the data a moment after the change event). Try once
+  // more before telling the person the image cannot be read.
+  function loadBitmapRetry(file) {
+    return loadBitmap(file).catch(function () {
+      return new Promise(function (resolve) { setTimeout(resolve, 500); })
+        .then(function () { return loadBitmap(file); });
+    });
+  }
+
   function detectAlpha(bitmap) {
     try {
       var s = 48;
@@ -117,8 +127,36 @@
     return 'image/jpeg';
   }
 
+  async function loadInto(file) {
+    src = null;
+    say('Reading the image…');
+    var bitmap = await loadBitmapRetry(file);
+    src = {
+      file: file, bitmap: bitmap,
+      w: bitmap.width, h: bitmap.height,
+      hasAlpha: /png|webp|gif/.test(file.type) ? detectAlpha(bitmap) : false
+    };
+    info.textContent = file.name + ' — ' + kb(file.size) + ' — ' + bitmap.width + '×' + bitmap.height + ' px';
+    info.classList.remove('hidden');
+  }
+
   async function compress() {
-    if (!src) return;
+    if (!src) {
+      // Nothing loaded: the first decode may have failed, so pressing the
+      // button gives the selected file another go instead of doing nothing.
+      var chosen = fileInput.files && fileInput.files[0];
+      if (!chosen) return;
+      if (busy) { pending = true; return; }
+      busy = true;
+      try {
+        await loadInto(chosen);
+      } catch (e) {
+        busy = false;
+        say('This image could not be read. Try another one.', 'err');
+        return;
+      }
+      busy = false;
+    }
     if (busy) { pending = true; return; }
     busy = true;
     goBtn.disabled = true;
@@ -233,17 +271,8 @@
       say('Choose an image file (JPG, PNG or WebP).', 'err');
       return;
     }
-    src = null;
-    say('Reading the image…');
     try {
-      var bitmap = await loadBitmap(file);
-      src = {
-        file: file, bitmap: bitmap,
-        w: bitmap.width, h: bitmap.height,
-        hasAlpha: /png|webp|gif/.test(file.type) ? detectAlpha(bitmap) : false
-      };
-      info.textContent = file.name + ' — ' + kb(file.size) + ' — ' + bitmap.width + '×' + bitmap.height + ' px';
-      info.classList.remove('hidden');
+      await loadInto(file);
       compress();
     } catch (e) {
       say('This image could not be read. Try another one.', 'err');
