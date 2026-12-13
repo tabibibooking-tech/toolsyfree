@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price per square metre calculator — and the reverse</title>
+<meta name="description" content="Work out the price per square metre from the total and the area, the total from a price per metre, and compare two units on the metre rather than the total.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/price-per-meter.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/price-per-meter.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/price-per-meter.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/price-per-meter.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Price per square metre — ToolsyFree">
+<meta property="og:description" content="Work out the price per square metre from the total and the area, the total from a price per metre, and compare two units on the metre rather than the total.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/price-per-meter.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Price per square metre — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/price-per-meter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out the price per square metre from the total and the area, the total from a price per metre, and compare two units on the metre rather than the total."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},{"@type":"ListItem","position":2,"name":"Price per square metre","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/price-per-meter.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the price per square metre worked out?","acceptedAnswer":{"@type":"Answer","text":"Divide the total price by the area in square metres. A flat at 2,000,000 for 100 m² is 20,000 a metre."}},{"@type":"Question","name":"How do I compare two flats of different sizes?","acceptedAnswer":{"@type":"Answer","text":"Work out the price per metre for each and compare those, not the totals. The gap per metre shows which is really dearer."}},{"@type":"Question","name":"What if the area is in square feet?","acceptedAnswer":{"@type":"Answer","text":"One square metre is 10.7639 square feet. Divide the price by the area in feet, then multiply by 10.7639 for the price per metre."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../tools/price-per-meter.html" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Price per square metre
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Price per square metre</h1>
+  <p class="lead">The total price does not tell you which unit is cheaper. The price per square metre does, and that is the sum every flat-hunter needs.</p>
+<section class="toolbox" aria-labelledby="m1">
+    <h2 id="m1">1. Price per metre from the total</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="mPrice">Total price</label>
+        <input class="field" id="mPrice" type="text" inputmode="decimal" placeholder="2000000">
+      </div>
+      <div>
+        <label class="lbl" for="mArea">Area in square metres</label>
+        <input class="field" id="mArea" type="text" inputmode="decimal" placeholder="100">
+      </div>
+    </div>
+    <div class="result" id="mResult">Type the total price and the area to see the result.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="m2">
+    <h2 id="m2">2. Total price from the price per metre</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="mPer">Price per metre</label>
+        <input class="field" id="mPer" type="text" inputmode="decimal" placeholder="20000">
+      </div>
+      <div>
+        <label class="lbl" for="mArea2">Area in square metres</label>
+        <input class="field" id="mArea2" type="text" inputmode="decimal" placeholder="100">
+      </div>
+    </div>
+    <div class="result" id="mTotalResult">Type the price per metre and the area.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="m3">
+    <h2 id="m3">3. Area from the total and the price per metre</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="mPrice3">Total price</label>
+        <input class="field" id="mPrice3" type="text" inputmode="decimal" placeholder="2000000">
+      </div>
+      <div>
+        <label class="lbl" for="mPer3">Price per metre</label>
+        <input class="field" id="mPer3" type="text" inputmode="decimal" placeholder="20000">
+      </div>
+    </div>
+    <div class="result" id="mAreaResult">Type the total price and the price per square metre.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="m4">
+    <h2 id="m4">4. Compare two units</h2>
+    <p class="muted">Price and area for each, compared per square metre.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="aPrice">First unit price</label>
+        <input class="field" id="aPrice" type="text" inputmode="decimal" placeholder="2000000">
+      </div>
+      <div>
+        <label class="lbl" for="aArea">Its area</label>
+        <input class="field" id="aArea" type="text" inputmode="decimal" placeholder="100">
+      </div>
+      <div>
+        <label class="lbl" for="bPrice">Second unit price</label>
+        <input class="field" id="bPrice" type="text" inputmode="decimal" placeholder="1500000">
+      </div>
+      <div>
+        <label class="lbl" for="bArea">Its area</label>
+        <input class="field" id="bArea" type="text" inputmode="decimal" placeholder="120">
+      </div>
+    </div>
+    <div class="result" id="mCmpResult">Type the price and the area for both units.</div>
+  </section>
+
+  <div class="prose">
+    <h2>The sums</h2>
+    <p>Price per metre = total ÷ area. The other way: total = price per metre × area. If a listing is in square feet, one square metre is 10.7639 square feet.</p>
+
+    <h2>Why the total misleads</h2>
+    <p>A unit at 1,500,000 for 120 m² is 12,500 a metre. Another at 2,000,000 for 100 m² is 20,000 a metre. The second costs 500,000 more in total and 60% more per metre. Comparing totals hides that.</p>
+
+    <h2>Before you compare</h2>
+    <ul>
+      <li>Check that the area is the unit's own net area, not a land share or a gross figure.</li>
+      <li>Ask about finish, deposit and instalments. A shell unit does not compare with a finished one on price per metre.</li>
+      <li>The contract area can differ from the measured area, and the law decides who carries the difference.</li>
+    </ul>
+
+    <h2>Questions people ask</h2>
+    <div class="faq">
+        <details><summary>How is the price per square metre worked out?</summary>
+        <p>Divide the total price by the area in square metres. A flat at 2,000,000 for 100 m² is 20,000 a metre.</p></details>
+<details><summary>How do I compare two flats of different sizes?</summary>
+        <p>Work out the price per metre for each and compare those, not the totals. The gap per metre shows which is really dearer.</p></details>
+<details><summary>What if the area is in square feet?</summary>
+        <p>One square metre is 10.7639 square feet. Divide the price by the area in feet, then multiply by 10.7639 for the price per metre.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">Also useful: <a href="percentage.html">Percentage calculator for the size of the gap between two units</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="water-intake.html">Daily water</a></h3><p>Work out how much water you need a day from your weight, with exercise</p></article>
+      <article class="tool"><h3><a href="compress-image.html">Compress an image</a></h3><p>Shrink an image and its dimensions.</p></article>
+      <article class="tool"><h3><a href="merge-pdf.html">Merge PDFs</a></h3><p>Join several files into one.</p></article>
+      <article class="tool"><h3><a href="rental-yield.html">Rental yield</a></h3><p>Work out the gross and net rental yield on a property after vacant mon</p></article>
+      <article class="tool"><h3><a href="volumetric-weight.html">Volumetric weight</a></h3><p>Work out a shipment's volumetric weight and the weight you are actuall</p></article>
+      <article class="tool"><h3><a href="pregnancy-due-date.html">Due date and gestational age</a></h3><p>Work out the estimated due date from the first day of your last period</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">About</a> | <a href="../privacy.html">Privacy</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/price-per-meter.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحويل HbA1c بين النسبة و mmol/mol | ToolsyFree</title>
+<meta name="description" content="حوّل نتيجة السكر التراكمي HbA1c بين النسبة المئوية والوحدة الدولية mmol/mol في الاتجاهين، مع تصنيف النتيجة.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/hba1c-converter.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="محول HbA1c — ToolsyFree">
+<meta property="og:description" content="حوّل نتيجة السكر التراكمي HbA1c بين النسبة المئوية والوحدة الدولية mmol/mol في الاتجاهين، مع تصنيف النتيجة.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"محول HbA1c — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"حوّل نتيجة السكر التراكمي HbA1c بين النسبة المئوية والوحدة الدولية mmol/mol في الاتجاهين، مع تصنيف النتيجة."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},{"@type":"ListItem","position":2,"name":"محول HbA1c","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/hba1c-converter.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أحول 7% إلى mmol/mol؟","acceptedAnswer":{"@type":"Answer","text":"استخدم (7 − 2.15) × 10.929 = 53 mmol/mol تقريباً."}},{"@type":"Question","name":"ما الفرق بين الوحدتين؟","acceptedAnswer":{"@type":"Answer","text":"الوحدة الدولية mmol/mol تقيس نفس الشيء بطريقة معيارية أدق، والنسبة المئوية ما زالت مستخدمة في كثير من المعامل."}},{"@type":"Question","name":"هل نتيجة HbA1c تشخص السكري وحدها؟","acceptedAnswer":{"@type":"Answer","text":"لا. تحتاج تأكيداً بتحليل ثانٍ أو بقياس آخر، والتشخيص للطبيب."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../articles.html">مقالات</a>
+    <a href="../about.html">عن الموقع</a>
+    <a href="../en/tools/hba1c-converter.html" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>محول HbA1c
+</nav>
+
+<main class="wrap toolpage">
+  <h1>محول HbA1c</h1>
+  <p class="lead">بعض المعامل تكتب النتيجة بالنسبة المئوية وأخرى بـ mmol/mol. التحويل بينهما بسيط لكن الخطأ فيه شائع.</p>
+  <p style="background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.8;margin:0 0 20px"><b>تنبيه:</b> معلومات عامة للتوعية فقط، وليست تشخيصاً ولا بديلاً عن استشارة الطبيب. لو عندك أعراض أو حالة مزمنة، راجع طبيبك.</p>
+<section class="toolbox" aria-labelledby="h1">
+    <h2 id="h1">١. من النسبة المئوية</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="hba1cPct">HbA1c %</label>
+        <input class="field" id="hba1cPct" type="text" inputmode="decimal" placeholder="7">
+      </div>
+    </div>
+    <div class="result" id="hba1cResult">اكتب النسبة المئوية.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="h2">
+    <h2 id="h2">٢. من الوحدة الدولية</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="hba1cMmol">mmol/mol</label>
+        <input class="field" id="hba1cMmol" type="text" inputmode="decimal" placeholder="53">
+      </div>
+    </div>
+    <div class="result" id="hba1cMmolResult">اكتب القيمة بالوحدة الدولية.</div>
+  </section>
+
+  <div class="prose">
+    <h2>المعادلة</h2>
+    <p>mmol/mol = (النسبة المئوية − 2.15) × 10.929. والعكس: النسبة = (mmol/mol ÷ 10.929) + 2.15.</p>
+    <p>نقاط مرجعية متعارف عليها: 6.5% = 48، و7% = 53، و8% = 64 mmol/mol.</p>
+
+    <h2>التصنيف</h2>
+    <ul>
+      <li>أقل من 5.7% (39): طبيعي.</li>
+      <li>5.7% إلى 6.4% (39 إلى 47): مرحلة ما قبل السكري.</li>
+      <li>6.5% (48) وأكثر: في مدى السكري، ويحتاج تأكيداً من الطبيب.</li>
+    </ul>
+    <p>النتيجة تتأثر بفقر الدم وأمراض الهيموجلوبين وبعض الحالات، وقد تكون مضللة في الحمل. القرار والتشخيص للطبيب دائماً.</p>
+
+    
+    <p>لو محتاج تحجز عند دكتور أو تسأل عن فحص، <a href="https://tabibibooking-tech.github.io/tabibi/">طبيبي</a> بيجمع الأطباء والمواعيد في مصر.</p>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+        <details><summary>كيف أحول 7% إلى mmol/mol؟</summary>
+        <p>استخدم (7 − 2.15) × 10.929 = 53 mmol/mol تقريباً.</p></details>
+<details><summary>ما الفرق بين الوحدتين؟</summary>
+        <p>الوحدة الدولية mmol/mol تقيس نفس الشيء بطريقة معيارية أدق، والنسبة المئوية ما زالت مستخدمة في كثير من المعامل.</p></details>
+<details><summary>هل نتيجة HbA1c تشخص السكري وحدها؟</summary>
+        <p>لا. تحتاج تأكيداً بتحليل ثانٍ أو بقياس آخر، والتشخيص للطبيب.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">اقرأ أيضاً: <a href="bmi-calculator.html">حاسبة كتلة الجسم BMI</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="percentage.html">حاسبة النسبة المئوية</a></h3><p>نسبة من رقم، أو نسبة التغيير.</p></article>
+      <article class="tool"><h3><a href="discount-calculator.html">حاسبة الخصم</a></h3><p>احسب السعر بعد الخصم</p></article>
+      <article class="tool"><h3><a href="margin-markup.html">حاسبة الهامش والزيادة</a></h3><p>احسب الهامش (من سعر البيع) والزيادة (من التكلفة) لنفس الربح</p></article>
+      <article class="tool"><h3><a href="bmi-calculator.html">حاسبة مؤشر كتلة الجسم</a></h3><p>احسب مؤشر كتلة الجسم من الطول والوزن</p></article>
+      <article class="tool"><h3><a href="egfr-calculator.html">حاسبة معدل الترشيح الكلوي</a></h3><p>احسب معدل الترشيح الكلوي التقديري eGFR من الكرياتينين والعمر والنوع بم</p></article>
+      <article class="tool"><h3><a href="qr-code.html">مولد QR Code</a></h3><p>رمز QR لأي رابط أو نص عربي.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">شروحات</a> | <a href="../articles.html">مقالات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/hba1c-converter.js" defer></script>
+<script src="../assets/hits.js" defer></script>
+</body>
+</html>

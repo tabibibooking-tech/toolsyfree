@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة تكلفة الاستيراد والتكلفة للوحدة | ToolsyFree</title>
+<meta name="description" content="احسب تكلفة الاستيراد الحقيقية: البضاعة والشحن والتأمين والجمارك والضريبة والتخليص، والتكلفة للوحدة بكل بند ظاهر.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="حاسبة التكلفة النهائية للاستيراد — ToolsyFree">
+<meta property="og:description" content="احسب تكلفة الاستيراد الحقيقية: البضاعة والشحن والتأمين والجمارك والضريبة والتخليص، والتكلفة للوحدة بكل بند ظاهر.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"حاسبة التكلفة النهائية للاستيراد — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"احسب تكلفة الاستيراد الحقيقية: البضاعة والشحن والتأمين والجمارك والضريبة والتخليص، والتكلفة للوحدة بكل بند ظاهر."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},{"@type":"ListItem","position":2,"name":"حاسبة التكلفة النهائية للاستيراد","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أعرف نسبة الجمارك على سلعتي؟","acceptedAnswer":{"@type":"Answer","text":"النسبة تعتمد على كود HS للسلعة في التعريفة الجمركية، وقد تتغير بقرارات. اطلب الكود من المخلص أو من شهادة الاستيراد، ثم اكتب النسبة هنا."}},{"@type":"Question","name":"لماذا الضريبة تُحسب على CIF + الجمارك؟","acceptedAnswer":{"@type":"Answer","text":"لأن وعاء الضريبة على الواردات في مصر هو القيمة الجمركية مضافاً إليها الرسوم الجمركية. الحساب على قيمة البضاعة وحدها يعطي رقماً أقل من الحقيقة."}},{"@type":"Question","name":"هل التكلفة للوحدة تشمل الشحن الداخلي؟","acceptedAnswer":{"@type":"Answer","text":"إذا أضفته في خانة «تخليص ومصاريف أخرى» فنعم. أي مصاريف تدفعها حتى تدخل المخزن مكانها هناك."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../articles.html">مقالات</a>
+    <a href="../about.html">عن الموقع</a>
+    <a href="../en/tools/landed-cost.html" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>حاسبة التكلفة النهائية للاستيراد
+</nav>
+
+<main class="wrap toolpage">
+  <h1>حاسبة التكلفة النهائية للاستيراد</h1>
+  <p class="lead">سعر البضاعة من المورد ليس تكلفتها. الأداة تجمع كل بند بالترتيب الصحيح، وتطلع التكلفة الحقيقية للوحدة التي تحسب عليها سعرك.</p>
+<section class="toolbox" aria-labelledby="lc1">
+    <h2 id="lc1">بنود الشحنة</h2>
+    <p class="muted">كل الأرقام بعملة واحدة، والنتيجة بنفس العملة.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="lcGoods">قيمة البضاعة</label>
+        <input class="field" id="lcGoods" type="text" inputmode="decimal" placeholder="100000">
+      </div>
+      <div>
+        <label class="lbl" for="lcShip">الشحن</label>
+        <input class="field" id="lcShip" type="text" inputmode="decimal" placeholder="15000">
+      </div>
+      <div>
+        <label class="lbl" for="lcIns">التأمين</label>
+        <input class="field" id="lcIns" type="text" inputmode="decimal" placeholder="2000">
+      </div>
+      <div>
+        <label class="lbl" for="lcDuty">نسبة الجمارك %<small>حسب كود HS في شهادة الاستيراد</small></label>
+        <input class="field" id="lcDuty" type="text" inputmode="decimal" placeholder="30">
+      </div>
+      <div>
+        <label class="lbl" for="lcVat">ضريبة القيمة المضافة %<small>افتراضي 14</small></label>
+        <input class="field" id="lcVat" type="text" inputmode="decimal" placeholder="14">
+      </div>
+      <div>
+        <label class="lbl" for="lcFees">تخليص ومصاريف أخرى</label>
+        <input class="field" id="lcFees" type="text" inputmode="decimal" placeholder="5000">
+      </div>
+      <div>
+        <label class="lbl" for="lcQty">الكمية (عدد الوحدات)</label>
+        <input class="field" id="lcQty" type="text" inputmode="decimal" placeholder="100">
+      </div>
+    </div>
+    <div class="result" id="lcResult">اكتب قيمة البضاعة لتبدأ الحساب.</div>
+    <p class="note">نسبة الجمارك تُكتب يدوياً لأنها تختلف بكود HS وبالقرارات الجمركية، وقد تتغير. الأداة لا تفترض نسبة من عندها.</p>
+  </section>
+
+  <div class="prose">
+    <h2>الترتيب الذي تحسب به الجمارك</h2>
+    <ol>
+      <li><b>CIF</b> = قيمة البضاعة + الشحن + التأمين. هذا هو الأساس الذي تحسب عليه الجمارك.</li>
+      <li><b>الجمارك</b> = CIF × نسبة الجمارك. النسبة تعتمد على كود HS للسلعة، وليست رقماً واحداً لكل الواردات.</li>
+      <li><b>وعاء الضريبة</b> = CIF + الجمارك، وضريبة القيمة المضافة 14% تُحسب عليه.</li>
+      <li><b>التكلفة النهائية</b> = CIF + الجمارك + الضريبة + التخليص والمصاريف.</li>
+      <li><b>التكلفة للوحدة</b> = التكلفة النهائية ÷ الكمية. هذا هو الرقم الذي تسعّر عليه.</li>
+    </ol>
+
+    <h2>أخطاء شائعة في التسعير</h2>
+    <ul>
+      <li>حساب الجمارك على قيمة البضاعة وحدها بدون الشحن والتأمين.</li>
+      <li>حساب الضريبة على قيمة البضاعة بدل وعاء CIF + الجمارك.</li>
+      <li>نسيان التخليص والنقل الداخلي والمناولة.</li>
+      <li>توزيع المصاريف على الكمية الخطأ، مثل عدد الكراتين بدل عدد الوحدات.</li>
+    </ul>
+
+    <h2>ملاحظة عن الضريبة</h2>
+    <p>ضريبة القيمة المضافة على الاستيراد قابلة للخصم إذا كنت مسجلاً في الضريبة، فلو هتخصمها لا تحسبها ضمن تكلفة البضاعة، لأنها لا تمثل عبئاً نهائياً عليك.</p>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+        <details><summary>كيف أعرف نسبة الجمارك على سلعتي؟</summary>
+        <p>النسبة تعتمد على كود HS للسلعة في التعريفة الجمركية، وقد تتغير بقرارات. اطلب الكود من المخلص أو من شهادة الاستيراد، ثم اكتب النسبة هنا.</p></details>
+<details><summary>لماذا الضريبة تُحسب على CIF + الجمارك؟</summary>
+        <p>لأن وعاء الضريبة على الواردات في مصر هو القيمة الجمركية مضافاً إليها الرسوم الجمركية. الحساب على قيمة البضاعة وحدها يعطي رقماً أقل من الحقيقة.</p></details>
+<details><summary>هل التكلفة للوحدة تشمل الشحن الداخلي؟</summary>
+        <p>إذا أضفته في خانة «تخليص ومصاريف أخرى» فنعم. أي مصاريف تدفعها حتى تدخل المخزن مكانها هناك.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">اقرأ أيضاً: <a href="vat-calculator.html">حاسبة ضريبة القيمة المضافة بشكل منفصل</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="price-per-meter.html">حاسبة سعر المتر المربع</a></h3><p>احسب سعر المتر المربع من السعر الكلي والمساحة</p></article>
+      <article class="tool"><h3><a href="volumetric-weight.html">حاسبة الوزن الحجمي</a></h3><p>احسب الوزن الحجمي للشحنة والوزن الذي يُحسب عليه الشحن فعلاً</p></article>
+      <article class="tool"><h3><a href="pregnancy-due-date.html">حاسبة موعد الولادة والعمر الحملِيّ</a></h3><p>احسب موعد الولادة المتوقع من أول يوم في آخر دورة</p></article>
+      <article class="tool"><h3><a href="percentage.html">حاسبة النسبة المئوية</a></h3><p>نسبة من رقم، أو نسبة التغيير.</p></article>
+      <article class="tool"><h3><a href="discount-calculator.html">حاسبة الخصم</a></h3><p>احسب السعر بعد الخصم</p></article>
+      <article class="tool"><h3><a href="margin-markup.html">حاسبة الهامش والزيادة</a></h3><p>احسب الهامش (من سعر البيع) والزيادة (من التكلفة) لنفس الربح</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">شروحات</a> | <a href="../articles.html">مقالات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/landed-cost.js" defer></script>
+<script src="../assets/hits.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة العمولة وتقسيمها بين المندوب والمكتب | ToolsyFree</title>
+<meta name="description" content="احسب عمولة صفقة بيع أو وساطة، ونصيب المندوب ونصيب المكتب منها، وقيمة الصفقة المطلوبة للوصول لعمولة معيّنة.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/commission-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="حاسبة العمولة — ToolsyFree">
+<meta property="og:description" content="احسب عمولة صفقة بيع أو وساطة، ونصيب المندوب ونصيب المكتب منها، وقيمة الصفقة المطلوبة للوصول لعمولة معيّنة.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"حاسبة العمولة — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"احسب عمولة صفقة بيع أو وساطة، ونصيب المندوب ونصيب المكتب منها، وقيمة الصفقة المطلوبة للوصول لعمولة معيّنة."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},{"@type":"ListItem","position":2,"name":"حاسبة العمولة","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/commission-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أحسب عمولة الوسيط؟","acceptedAnswer":{"@type":"Answer","text":"اضرب قيمة الصفقة في نسبة العمولة ÷ 100. صفقة 250,000 بنسبة 2.5% تساوي 6,250."}},{"@type":"Question","name":"كيف يُقسم نصيب المندوب والمكتب؟","acceptedAnswer":{"@type":"Answer","text":"نصيب المندوب = العمولة × نسبة مشاركته. لو المشاركة 50%، فنصف العمولة للمندوب ونصفها للمكتب، وليس نصف قيمة الصفقة."}},{"@type":"Question","name":"هل العمولة عليها ضريبة؟","acceptedAnswer":{"@type":"Answer","text":"في مصر كثير من خدمات الوساطة تخضع لضريبة القيمة المضافة 14%، حسب تسجيل المكتب. احسبها على مبلغ العمولة نفسها."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../articles.html">مقالات</a>
+    <a href="../about.html">عن الموقع</a>
+    <a href="../en/tools/commission-calculator.html" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>حاسبة العمولة
+</nav>
+
+<main class="wrap toolpage">
+  <h1>حاسبة العمولة</h1>
+  <p class="lead">العمولة نسبة من قيمة الصفقة، ونصيب المندوب نسبة من العمولة نفسها. الخلط بين الاثنين يطلع أرقاماً غريبة في آخر الشهر.</p>
+<section class="toolbox" aria-labelledby="c1">
+    <h2 id="c1">١. عمولة الصفقة وتقسيمها</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="cDeal">قيمة الصفقة</label>
+        <input class="field" id="cDeal" type="text" inputmode="decimal" placeholder="250000">
+      </div>
+      <div>
+        <label class="lbl" for="cRate">نسبة العمولة %</label>
+        <input class="field" id="cRate" type="text" inputmode="decimal" placeholder="2.5">
+      </div>
+      <div>
+        <label class="lbl" for="cShare">نصيب المندوب من العمولة %<small>افتراضي 50</small></label>
+        <input class="field" id="cShare" type="text" inputmode="decimal" placeholder="50">
+      </div>
+    </div>
+    <div class="result" id="cResult">اكتب قيمة الصفقة ونسبة العمولة لتظهر النتيجة.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="c2">
+    <h2 id="c2">٢. الصفقة المطلوبة لعمولة معيّنة</h2>
+    <p class="muted">لو عايز توصل لرقم شهري محدد، دي قيمة الصفقة المطلوبة.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="cTarget">العمولة المطلوبة</label>
+        <input class="field" id="cTarget" type="text" inputmode="decimal" placeholder="5000">
+      </div>
+      <div>
+        <label class="lbl" for="cRate2">نسبة العمولة %</label>
+        <input class="field" id="cRate2" type="text" inputmode="decimal" placeholder="2.5">
+      </div>
+    </div>
+    <div class="result" id="cRevResult">اكتب العمولة المطلوبة ونسبة العمولة.</div>
+  </section>
+
+  <div class="prose">
+    <h2>ثلاث نسب، لا تخلط بينها</h2>
+    <ul>
+      <li><b>نسبة العمولة:</b> من قيمة الصفقة. صفقة 250,000 بنسبة 2.5% تعني عمولة 6,250.</li>
+      <li><b>نصيب المندوب:</b> من العمولة، لا من الصفقة. 50% تعني 3,125 للمندوب و3,125 للمكتب.</li>
+      <li><b>نسبة المندوب من الصفقة:</b> لو حبيت تعرفها، فهي 2.5% × 50% = 1.25% من الصفقة.</li>
+    </ul>
+    <p>الخطأ الشائع أن يحسب المندوب 2.5% × 50% من قيمة الصفقة ثم يظن أن الناتج هو نصيبه، فيخرج برقم أقل أو أكثر من الحقيقة.</p>
+
+    <h2>ملاحظات عملية</h2>
+    <ul>
+      <li>العمولة قد تخضع لضريبة القيمة المضافة 14% في مصر. استخدم <a href="vat-calculator.html">حاسبة ضريبة القيمة المضافة</a> على مبلغ العمولة.</li>
+      <li>بعض المكاتب تحسب العمولة على السعر قبل الضريبة، وبعضها بعدها. اتفق على الأساس قبل الصفقة.</li>
+      <li>في الإيجارات، العمولة عادة نسبة من إيجار سنة كاملة، وليست من الإيجار الشهري.</li>
+    </ul>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+        <details><summary>كيف أحسب عمولة الوسيط؟</summary>
+        <p>اضرب قيمة الصفقة في نسبة العمولة ÷ 100. صفقة 250,000 بنسبة 2.5% تساوي 6,250.</p></details>
+<details><summary>كيف يُقسم نصيب المندوب والمكتب؟</summary>
+        <p>نصيب المندوب = العمولة × نسبة مشاركته. لو المشاركة 50%، فنصف العمولة للمندوب ونصفها للمكتب، وليس نصف قيمة الصفقة.</p></details>
+<details><summary>هل العمولة عليها ضريبة؟</summary>
+        <p>في مصر كثير من خدمات الوساطة تخضع لضريبة القيمة المضافة 14%، حسب تسجيل المكتب. احسبها على مبلغ العمولة نفسها.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">اقرأ أيضاً: <a href="vat-calculator.html">حاسبة ضريبة القيمة المضافة على العمولة</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="volumetric-weight.html">حاسبة الوزن الحجمي</a></h3><p>احسب الوزن الحجمي للشحنة والوزن الذي يُحسب عليه الشحن فعلاً</p></article>
+      <article class="tool"><h3><a href="pregnancy-due-date.html">حاسبة موعد الولادة والعمر الحملِيّ</a></h3><p>احسب موعد الولادة المتوقع من أول يوم في آخر دورة</p></article>
+      <article class="tool"><h3><a href="percentage.html">حاسبة النسبة المئوية</a></h3><p>نسبة من رقم، أو نسبة التغيير.</p></article>
+      <article class="tool"><h3><a href="discount-calculator.html">حاسبة الخصم</a></h3><p>احسب السعر بعد الخصم</p></article>
+      <article class="tool"><h3><a href="gold-price.html">سعر جرام الذهب عالمياً بالجنيه</a></h3><p>سعر جرام الذهب بعيارات 24 و21 و18 بالجنيه المصري</p></article>
+      <article class="tool"><h3><a href="calories-calculator.html">حاسبة السعرات اليومية</a></h3><p>احسب معدل الأيض الأساسي والسعرات اليومية التي تحافظ على وزنك بمعادلة M</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">شروحات</a> | <a href="../articles.html">مقالات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/commission-calculator.js" defer></script>
+<script src="../assets/hits.js" defer></script>
+</body>
+</html>

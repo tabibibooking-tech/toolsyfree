@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Margin and markup calculator — the difference</title>
+<meta name="description" content="Work out the margin (of the price) and the markup (of the cost) for the same profit, and the price that hits a target margin or a target markup.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/margin-markup.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/margin-markup.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/margin-markup.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/margin-markup.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Margin and markup — ToolsyFree">
+<meta property="og:description" content="Work out the margin (of the price) and the markup (of the cost) for the same profit, and the price that hits a target margin or a target markup.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/margin-markup.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Margin and markup — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/margin-markup.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out the margin (of the price) and the markup (of the cost) for the same profit, and the price that hits a target margin or a target markup."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},{"@type":"ListItem","position":2,"name":"Margin and markup","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/margin-markup.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between margin and markup?","acceptedAnswer":{"@type":"Answer","text":"Margin is a share of the selling price, markup is a share of the cost. For the same profit the margin is always the lower number."}},{"@type":"Question","name":"How do I price for a 40% margin?","acceptedAnswer":{"@type":"Answer","text":"Divide the cost by (1 − 0.4). A cost of 100 gives 166.67. Multiplying by 1.4 gives 140, which is only a 28.6% margin."}},{"@type":"Question","name":"Which one do shops use?","acceptedAnswer":{"@type":"Answer","text":"Many shops use markup because it is easier to apply to cost, while financial reports use margin. What matters is knowing which number is in front of you."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../tools/margin-markup.html" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Margin and markup
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Margin and markup</h1>
+  <p class="lead">The same profit gives a different percentage depending on whether you divide by the price or the cost. Confusing the two is the commonest pricing mistake.</p>
+<section class="toolbox" aria-labelledby="g1">
+    <h2 id="g1">1. From cost and selling price</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="gCost">Cost</label>
+        <input class="field" id="gCost" type="text" inputmode="decimal" placeholder="100">
+      </div>
+      <div>
+        <label class="lbl" for="gPrice">Selling price</label>
+        <input class="field" id="gPrice" type="text" inputmode="decimal" placeholder="150">
+      </div>
+    </div>
+    <div class="result" id="gResult">Type the cost and the selling price to see the result.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="g2">
+    <h2 id="g2">2. Price for a target margin</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="gCost2">Cost</label>
+        <input class="field" id="gCost2" type="text" inputmode="decimal" placeholder="100">
+      </div>
+      <div>
+        <label class="lbl" for="gMarginPct">Margin wanted %</label>
+        <input class="field" id="gMarginPct" type="text" inputmode="decimal" placeholder="40">
+      </div>
+    </div>
+    <div class="result" id="gMarginResult">Type the cost and the margin you want.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="g3">
+    <h2 id="g3">3. Price for a target markup</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="gCost3">Cost</label>
+        <input class="field" id="gCost3" type="text" inputmode="decimal" placeholder="100">
+      </div>
+      <div>
+        <label class="lbl" for="gMarkupPct">Markup wanted %</label>
+        <input class="field" id="gMarkupPct" type="text" inputmode="decimal" placeholder="40">
+      </div>
+    </div>
+    <div class="result" id="gMarkupResult">Type the cost and the markup you want.</div>
+  </section>
+
+  <div class="prose">
+    <h2>Two definitions that do not swap</h2>
+    <p><b>Margin</b> = profit ÷ selling price. <b>Markup</b> = profit ÷ cost. A cost of 100 sold at 150 is 50 of profit, which is a 33.3% margin and a 50% markup at the same time. One sale, two numbers.</p>
+    <p>If you price for a 40% margin by multiplying cost by 1.4, you get 140, and the real margin is 28.6%, not 40%. The price for a 40% margin is 100 ÷ (1 − 0.4) = 166.67.</p>
+
+    <h2>Which to use</h2>
+    <ul>
+      <li>Management reports and profit-based pricing use the margin.</li>
+      <li>Quick pricing from cost usually uses markup, which delivers a lower margin than the number suggests.</li>
+      <li>Agree with your accountant which one your price list means, or the gap shows up at year end.</li>
+    </ul>
+
+    <h2>Questions people ask</h2>
+    <div class="faq">
+        <details><summary>What is the difference between margin and markup?</summary>
+        <p>Margin is a share of the selling price, markup is a share of the cost. For the same profit the margin is always the lower number.</p></details>
+<details><summary>How do I price for a 40% margin?</summary>
+        <p>Divide the cost by (1 − 0.4). A cost of 100 gives 166.67. Multiplying by 1.4 gives 140, which is only a 28.6% margin.</p></details>
+<details><summary>Which one do shops use?</summary>
+        <p>Many shops use markup because it is easier to apply to cost, while financial reports use margin. What matters is knowing which number is in front of you.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">Also useful: <a href="discount-calculator.html">Discount calculator: is the discount on the price or on the cost</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and sentences.</p></article>
+      <article class="tool"><h3><a href="vat-calculator.html">VAT calculator</a></h3><p>Work out VAT on any amount, added on top or taken out of a VAT-inclusi</p></article>
+      <article class="tool"><h3><a href="rental-yield.html">Rental yield</a></h3><p>Work out the gross and net rental yield on a property after vacant mon</p></article>
+      <article class="tool"><h3><a href="bmi-calculator.html">Body mass index</a></h3><p>Work out your BMI from height and weight, see where it falls on the WH</p></article>
+      <article class="tool"><h3><a href="bsa-calculator.html">Body surface area</a></h3><p>Work out body surface area with the Mosteller and Du Bois equations fr</p></article>
+      <article class="tool"><h3><a href="age-calculator.html">Age calculator</a></h3><p>Your age in years, months and days.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">About</a> | <a href="../privacy.html">Privacy</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/margin-markup.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

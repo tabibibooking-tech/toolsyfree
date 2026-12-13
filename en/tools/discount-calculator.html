@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discount calculator — price after one or two discounts</title>
+<meta name="description" content="Work out the price after a discount, after two discounts in a row, and the original price behind a sale price. See the real percentage you saved.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/discount-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/discount-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Discount calculator — ToolsyFree">
+<meta property="og:description" content="Work out the price after a discount, after two discounts in a row, and the original price behind a sale price. See the real percentage you saved.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/discount-calculator.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Discount calculator — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/discount-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out the price after a discount, after two discounts in a row, and the original price behind a sale price. See the real percentage you saved."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},{"@type":"ListItem","position":2,"name":"Discount calculator","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/discount-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I stack two discounts?","acceptedAnswer":{"@type":"Answer","text":"Multiply by (1 − rate) for each one in order. 1000 with 40% then 10% is 1000 × 0.6 × 0.9 = 540."}},{"@type":"Question","name":"How do I find the original price from a sale price?","acceptedAnswer":{"@type":"Answer","text":"Divide the final price by (1 − rate ÷ 100). 800 after 20% off means 800 ÷ 0.8 = 1000."}},{"@type":"Question","name":"Is the real percentage different from the advertised one?","acceptedAnswer":{"@type":"Answer","text":"Yes when there is more than one discount. The real percentage is what you saved over the original price, and it is always lower than the sum of the advertised rates."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../tools/discount-calculator.html" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Discount calculator
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Discount calculator</h1>
+  <p class="lead">40% then 10% is not 50%. This works out stacked discounts properly and shows the percentage you actually paid.</p>
+<section class="toolbox" aria-labelledby="d1">
+    <h2 id="d1">1. Price to final price</h2>
+    <p class="muted">One discount, or an extra discount taken off the already-reduced price.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="dPrice">Price before the discount</label>
+        <input class="field" id="dPrice" type="text" inputmode="decimal" placeholder="1000">
+      </div>
+      <div>
+        <label class="lbl" for="dFirst">Discount %</label>
+        <input class="field" id="dFirst" type="text" inputmode="decimal" placeholder="40">
+      </div>
+      <div>
+        <label class="lbl" for="dSecond">Extra discount %<small>optional</small></label>
+        <input class="field" id="dSecond" type="text" inputmode="decimal" placeholder="10">
+      </div>
+    </div>
+    <div class="result" id="dResult">Type the price and the discount to see the result.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="d2">
+    <h2 id="d2">2. Final price back to the original</h2>
+    <p class="muted">A tag says "20% off" and you only know the price you paid.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="dFinal">Price after the discount</label>
+        <input class="field" id="dFinal" type="text" inputmode="decimal" placeholder="800">
+      </div>
+      <div>
+        <label class="lbl" for="dPct">Discount %</label>
+        <input class="field" id="dPct" type="text" inputmode="decimal" placeholder="20">
+      </div>
+    </div>
+    <div class="result" id="dRevResult">Type the price after the discount and the discount rate.</div>
+  </section>
+
+  <div class="prose">
+    <h2>Why the percentages do not add up</h2>
+    <p>40% then 10% is not 50%. The first takes 1000 down to 600, and the second comes off 600 rather than 1000, landing at 540. That is 46% off, not 50%. The more discounts you stack, the bigger the gap.</p>
+
+    <h2>The formulas</h2>
+    <ul>
+      <li><b>One discount:</b> final = price × (1 − rate ÷ 100).</li>
+      <li><b>Two discounts:</b> final = price × (1 − first ÷ 100) × (1 − second ÷ 100).</li>
+      <li><b>Backwards:</b> original = final ÷ (1 − rate ÷ 100).</li>
+    </ul>
+
+    <h2>Before you pay</h2>
+    <ul>
+      <li>Compare the real percentage, not the advertised one. Two different stacks can land on the same final price.</li>
+      <li>Check the price before the sale. A discount on a raised price is not a discount.</li>
+      <li>Tax is normally calculated after the discount, not before it.</li>
+    </ul>
+
+    <h2>Questions people ask</h2>
+    <div class="faq">
+        <details><summary>How do I stack two discounts?</summary>
+        <p>Multiply by (1 − rate) for each one in order. 1000 with 40% then 10% is 1000 × 0.6 × 0.9 = 540.</p></details>
+<details><summary>How do I find the original price from a sale price?</summary>
+        <p>Divide the final price by (1 − rate ÷ 100). 800 after 20% off means 800 ÷ 0.8 = 1000.</p></details>
+<details><summary>Is the real percentage different from the advertised one?</summary>
+        <p>Yes when there is more than one discount. The real percentage is what you saved over the original price, and it is always lower than the sum of the advertised rates.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">Also useful: <a href="percentage.html">Percentage calculator: discounts, increases and the change between two numbers</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="price-per-meter.html">Price per square metre</a></h3><p>Work out the price per square metre from the total and the area, the t</p></article>
+      <article class="tool"><h3><a href="landed-cost.html">Landed cost calculator</a></h3><p>Work out the real cost of an import: goods, shipping, insurance, custo</p></article>
+      <article class="tool"><h3><a href="hba1c-converter.html">HbA1c converter</a></h3><p>Convert an HbA1c result between percent and mmol/mol in both direction</p></article>
+      <article class="tool"><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and sentences.</p></article>
+      <article class="tool"><h3><a href="vat-calculator.html">VAT calculator</a></h3><p>Work out VAT on any amount, added on top or taken out of a VAT-inclusi</p></article>
+      <article class="tool"><h3><a href="margin-markup.html">Margin and markup</a></h3><p>Work out the margin (of the price) and the markup (of the cost) for th</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">About</a> | <a href="../privacy.html">Privacy</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/discount-calculator.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

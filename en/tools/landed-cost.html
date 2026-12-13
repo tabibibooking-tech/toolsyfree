@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landed cost calculator — true cost per unit</title>
+<meta name="description" content="Work out the real cost of an import: goods, shipping, insurance, customs duty, VAT and clearance, with the cost per unit and every line shown.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/landed-cost.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Landed cost calculator — ToolsyFree">
+<meta property="og:description" content="Work out the real cost of an import: goods, shipping, insurance, customs duty, VAT and clearance, with the cost per unit and every line shown.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Landed cost calculator — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out the real cost of an import: goods, shipping, insurance, customs duty, VAT and clearance, with the cost per unit and every line shown."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},{"@type":"ListItem","position":2,"name":"Landed cost calculator","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/landed-cost.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I find the duty rate for my goods?","acceptedAnswer":{"@type":"Answer","text":"The rate follows the HS code in the customs tariff, and it changes by decree. Get the code from your broker or the import entry, then type the rate here."}},{"@type":"Question","name":"Why is VAT charged on CIF plus duty?","acceptedAnswer":{"@type":"Answer","text":"Because the VAT base on imports is the customs value plus the customs charges. Charging it on the goods value alone understates the total."}},{"@type":"Question","name":"Does the cost per unit include inland transport?","acceptedAnswer":{"@type":"Answer","text":"If you put it in clearance and other fees, yes. Every cost you pay until the goods reach your store belongs there."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../tools/landed-cost.html" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Landed cost calculator
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Landed cost calculator</h1>
+  <p class="lead">The supplier's price is not the cost. This adds every line in the right order and gives the true cost per unit you price from.</p>
+<section class="toolbox" aria-labelledby="lc1">
+    <h2 id="lc1">The shipment</h2>
+    <p class="muted">All figures in one currency, and the result in the same one.</p>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="lcGoods">Goods value</label>
+        <input class="field" id="lcGoods" type="text" inputmode="decimal" placeholder="100000">
+      </div>
+      <div>
+        <label class="lbl" for="lcShip">Shipping</label>
+        <input class="field" id="lcShip" type="text" inputmode="decimal" placeholder="15000">
+      </div>
+      <div>
+        <label class="lbl" for="lcIns">Insurance</label>
+        <input class="field" id="lcIns" type="text" inputmode="decimal" placeholder="2000">
+      </div>
+      <div>
+        <label class="lbl" for="lcDuty">Customs duty %<small>from the HS code on the entry</small></label>
+        <input class="field" id="lcDuty" type="text" inputmode="decimal" placeholder="30">
+      </div>
+      <div>
+        <label class="lbl" for="lcVat">VAT %<small>14 by default</small></label>
+        <input class="field" id="lcVat" type="text" inputmode="decimal" placeholder="14">
+      </div>
+      <div>
+        <label class="lbl" for="lcFees">Clearance and other fees</label>
+        <input class="field" id="lcFees" type="text" inputmode="decimal" placeholder="5000">
+      </div>
+      <div>
+        <label class="lbl" for="lcQty">Quantity (units)</label>
+        <input class="field" id="lcQty" type="text" inputmode="decimal" placeholder="100">
+      </div>
+    </div>
+    <div class="result" id="lcResult">Type the goods value to start.</div>
+    <p class="note">The duty rate is typed by hand because it follows the HS code and the customs rulings, and it changes. The tool does not assume a rate of its own.</p>
+  </section>
+
+  <div class="prose">
+    <h2>The order customs works in</h2>
+    <ol>
+      <li><b>CIF</b> = goods + shipping + insurance. This is the base duty is charged on.</li>
+      <li><b>Duty</b> = CIF × the duty rate. The rate follows the HS code of the goods, not one number for all imports.</li>
+      <li><b>VAT base</b> = CIF + duty, and the 14% VAT is charged on that.</li>
+      <li><b>Total cost</b> = CIF + duty + VAT + clearance and fees.</li>
+      <li><b>Cost per unit</b> = total ÷ quantity. This is the figure you price from.</li>
+    </ol>
+
+    <h2>Common pricing mistakes</h2>
+    <ul>
+      <li>Charging duty on the goods value alone, without shipping and insurance.</li>
+      <li>Charging VAT on the goods value instead of CIF plus duty.</li>
+      <li>Forgetting clearance, inland transport and handling.</li>
+      <li>Dividing by the wrong quantity, such as cartons instead of units.</li>
+    </ul>
+
+    <h2>A note on the VAT</h2>
+    <p>Import VAT is reclaimable if you are VAT-registered, so if you can claim it back, leave it out of the goods cost, because it is not a final expense for you.</p>
+
+    <h2>Questions people ask</h2>
+    <div class="faq">
+        <details><summary>How do I find the duty rate for my goods?</summary>
+        <p>The rate follows the HS code in the customs tariff, and it changes by decree. Get the code from your broker or the import entry, then type the rate here.</p></details>
+<details><summary>Why is VAT charged on CIF plus duty?</summary>
+        <p>Because the VAT base on imports is the customs value plus the customs charges. Charging it on the goods value alone understates the total.</p></details>
+<details><summary>Does the cost per unit include inland transport?</summary>
+        <p>If you put it in clearance and other fees, yes. Every cost you pay until the goods reach your store belongs there.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">Also useful: <a href="vat-calculator.html">VAT calculator for a single amount</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="price-per-meter.html">Price per square metre</a></h3><p>Work out the price per square metre from the total and the area, the t</p></article>
+      <article class="tool"><h3><a href="volumetric-weight.html">Volumetric weight</a></h3><p>Work out a shipment's volumetric weight and the weight you are actuall</p></article>
+      <article class="tool"><h3><a href="pregnancy-due-date.html">Due date and gestational age</a></h3><p>Work out the estimated due date from the first day of your last period</p></article>
+      <article class="tool"><h3><a href="percentage.html">Percentage calculator</a></h3><p>A percentage of a number, or the change.</p></article>
+      <article class="tool"><h3><a href="discount-calculator.html">Discount calculator</a></h3><p>Work out the price after a discount, after two discounts in a row, and</p></article>
+      <article class="tool"><h3><a href="margin-markup.html">Margin and markup</a></h3><p>Work out the margin (of the price) and the markup (of the cost) for th</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">About</a> | <a href="../privacy.html">Privacy</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/landed-cost.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

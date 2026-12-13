@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily calorie calculator — BMR and TDEE estimate</title>
+<meta name="description" content="Work out your basal metabolic rate and the calories that hold your weight with the Mifflin-St Jeor equation, plus an estimate for losing and gaining.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/calories-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/calories-calculator.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/calories-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/calories-calculator.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Daily calories — ToolsyFree">
+<meta property="og:description" content="Work out your basal metabolic rate and the calories that hold your weight with the Mifflin-St Jeor equation, plus an estimate for losing and gaining.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/tools/calories-calculator.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Daily calories — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/calories-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out your basal metabolic rate and the calories that hold your weight with the Mifflin-St Jeor equation, plus an estimate for losing and gaining."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},{"@type":"ListItem","position":2,"name":"Daily calories","item":"https://tabibibooking-tech.github.io/toolsyfree/en/tools/calories-calculator.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are daily calories worked out?","acceptedAnswer":{"@type":"Answer","text":"With the Mifflin-St Jeor equation for basal metabolic rate, multiplied by an activity factor. The tool shows both numbers."}},{"@type":"Question","name":"How much less should I eat to lose weight?","acceptedAnswer":{"@type":"Answer","text":"A gap of about 500 calories a day gives roughly half a kilo a week, though part of the gap is better made up with movement than with food alone."}},{"@type":"Question","name":"Are the numbers exact?","acceptedAnswer":{"@type":"Answer","text":"They are estimates that move with muscle, real activity and how you count food. Watch your weight for two weeks and adjust from what happens."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../tools/calories-calculator.html" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span>Daily calories
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Daily calories</h1>
+  <p class="lead">What you need depends on weight, height, age and activity. This gives the number that holds your weight, then a range for losing it.</p>
+  <p style="background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.8;margin:0 0 20px"><b>Please note:</b> General information for awareness only. It is not a diagnosis and not a substitute for a doctor. If you have symptoms or a long-term condition, see your doctor.</p>
+<section class="toolbox" aria-labelledby="c1">
+    <h2 id="c1">Your numbers</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="calSex">Sex</label>
+        <select class="field" id="calSex">
+          <option value="male" selected>Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+      <div>
+        <label class="lbl" for="calAge">Age (years)</label>
+        <input class="field" id="calAge" type="text" inputmode="decimal" placeholder="30">
+      </div>
+      <div>
+        <label class="lbl" for="calWeight">Weight (kg)</label>
+        <input class="field" id="calWeight" type="text" inputmode="decimal" placeholder="80">
+      </div>
+      <div>
+        <label class="lbl" for="calHeight">Height (cm)</label>
+        <input class="field" id="calHeight" type="text" inputmode="decimal" placeholder="175">
+      </div>
+      <div>
+        <label class="lbl" for="calActivity">Daily activity</label>
+        <select class="field" id="calActivity">
+          <option value="sedentary" selected>Sedentary — desk work</option>
+          <option value="light">Light — exercise 1 to 3 days</option>
+          <option value="moderate">Moderate — 3 to 5 days</option>
+          <option value="active">Active — 6 to 7 days</option>
+          <option value="very">Very active — physical job or twice-daily training</option>
+        </select>
+      </div>
+    </div>
+    <div class="result" id="calResult">Type the age, weight and height to see the result.</div>
+  </section>
+
+  <div class="prose">
+    <h2>The equation used</h2>
+    <p>Basal metabolic rate by Mifflin-St Jeor: 10 × weight + 6.25 × height − 5 × age + 5 for men, and −161 for women. That is then multiplied by an activity factor: 1.2 sedentary, 1.375 light, 1.55 moderate, 1.725 active, 1.9 very active.</p>
+    <p>Example: a man of 80 kg, 180 cm, aged 30: 800 + 1125 − 150 + 5 = 1780 calories, which at 1.2 becomes 2136 to hold his weight.</p>
+
+    <h2>How to use it</h2>
+    <ul>
+      <li>Losing about half a kilo a week needs a gap near 500 calories a day, best split between movement and food.</li>
+      <li>Cutting far below your needs costs muscle and slows you down, and the weight usually returns.</li>
+      <li>Pregnancy, breastfeeding, children and teenagers need different sums, and this tool does not cover them.</li>
+    </ul>
+    <p>The numbers are estimates that move with muscle and real activity. Use them as a starting point, measure over two weeks, then adjust.</p>
+
+    
+    <p>If you need to see a doctor, <a href="https://tabibibooking-tech.github.io/tabibi/">Tabibi</a> lists doctors and appointment times in Egypt.</p>
+
+    <h2>Questions people ask</h2>
+    <div class="faq">
+        <details><summary>How are daily calories worked out?</summary>
+        <p>With the Mifflin-St Jeor equation for basal metabolic rate, multiplied by an activity factor. The tool shows both numbers.</p></details>
+<details><summary>How much less should I eat to lose weight?</summary>
+        <p>A gap of about 500 calories a day gives roughly half a kilo a week, though part of the gap is better made up with movement than with food alone.</p></details>
+<details><summary>Are the numbers exact?</summary>
+        <p>They are estimates that move with muscle, real activity and how you count food. Watch your weight for two weeks and adjust from what happens.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">Also useful: <a href="bmi-calculator.html">Body mass index calculator</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Other tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="hba1c-converter.html">HbA1c converter</a></h3><p>Convert an HbA1c result between percent and mmol/mol in both direction</p></article>
+      <article class="tool"><h3><a href="word-counter.html">Word counter</a></h3><p>Words, characters and sentences.</p></article>
+      <article class="tool"><h3><a href="vat-calculator.html">VAT calculator</a></h3><p>Work out VAT on any amount, added on top or taken out of a VAT-inclusi</p></article>
+      <article class="tool"><h3><a href="rental-yield.html">Rental yield</a></h3><p>Work out the gross and net rental yield on a property after vacant mon</p></article>
+      <article class="tool"><h3><a href="volumetric-weight.html">Volumetric weight</a></h3><p>Work out a shipment's volumetric weight and the weight you are actuall</p></article>
+      <article class="tool"><h3><a href="bsa-calculator.html">Body surface area</a></h3><p>Work out body surface area with the Mosteller and Du Bois equations fr</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">About</a> | <a href="../privacy.html">Privacy</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/calories-calculator.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

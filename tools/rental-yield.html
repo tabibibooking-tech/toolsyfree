@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة عائد الإيجار السنوي للعقار | ToolsyFree</title>
+<meta name="description" content="احسب العائد الإجمالي والصافي لإيجار عقار، بعد شهور الفراغ والمصاريف، وعدد السنوات اللازمة لاسترداد سعر العقار.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html">
+<link rel="alternate" hreflang="ar" href="https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html">
+<link rel="alternate" hreflang="en" href="https://tabibibooking-tech.github.io/toolsyfree/en/tools/rental-yield.html">
+<link rel="alternate" hreflang="x-default" href="https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="حاسبة عائد الإيجار — ToolsyFree">
+<meta property="og:description" content="احسب العائد الإجمالي والصافي لإيجار عقار، بعد شهور الفراغ والمصاريف، وعدد السنوات اللازمة لاسترداد سعر العقار.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"حاسبة عائد الإيجار — ToolsyFree","url":"https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html","applicationCategory":"UtilitiesApplication","operatingSystem":"متصفح الويب","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"احسب العائد الإجمالي والصافي لإيجار عقار، بعد شهور الفراغ والمصاريف، وعدد السنوات اللازمة لاسترداد سعر العقار."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/"},{"@type":"ListItem","position":2,"name":"حاسبة عائد الإيجار","item":"https://tabibibooking-tech.github.io/toolsyfree/tools/rental-yield.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أحسب عائد الإيجار؟","acceptedAnswer":{"@type":"Answer","text":"اقسم الإيجار السنوي على سعر العقار واضرب في 100. إيجار 96,000 على عقار بـ2,000,000 يعطي عائداً إجمالياً 4.8%."}},{"@type":"Question","name":"ما الفرق بين العائد الإجمالي والصافي؟","acceptedAnswer":{"@type":"Answer","text":"الصافي يخصم شهور الفراغ والمصاريف السنوية مثل الصيانة والخدمات، ويكون دائماً أقل من الإجمالي."}},{"@type":"Question","name":"هل العائد يشمل زيادة قيمة العقار؟","acceptedAnswer":{"@type":"Answer","text":"لا. العائد هنا من الإيجار فقط. زيادة السعر مكسب رأسمالي منفصل، ولا يُحسب في العائد."}}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="../index.html">كل الأدوات</a>
+    <a href="../guides.html">شروحات</a>
+    <a href="../articles.html">مقالات</a>
+    <a href="../about.html">عن الموقع</a>
+    <a href="../en/tools/rental-yield.html" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="مسار التنقل">
+  <a href="../index.html">الرئيسية</a><span>›</span>حاسبة عائد الإيجار
+</nav>
+
+<main class="wrap toolpage">
+  <h1>حاسبة عائد الإيجار</h1>
+  <p class="lead">الإيجار الشهري وحده لا يقول إن كان العقار يستحق سعره. العائد السنوي هو الرقم الذي يقارن بين عقارين، والصافي هو الذي يهمك.</p>
+<section class="toolbox" aria-labelledby="y1">
+    <h2 id="y1">بيانات العقار</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="yPrice">سعر العقار</label>
+        <input class="field" id="yPrice" type="text" inputmode="decimal" placeholder="2000000">
+      </div>
+      <div>
+        <label class="lbl" for="yRent">الإيجار الشهري</label>
+        <input class="field" id="yRent" type="text" inputmode="decimal" placeholder="8000">
+      </div>
+      <div>
+        <label class="lbl" for="yVacancy">شهور فراغ في السنة<small>اختياري</small></label>
+        <input class="field" id="yVacancy" type="text" inputmode="decimal" placeholder="1">
+      </div>
+      <div>
+        <label class="lbl" for="yCosts">مصاريف سنوية<small>صيانة وخدمات وضريبة</small></label>
+        <input class="field" id="yCosts" type="text" inputmode="decimal" placeholder="12000">
+      </div>
+    </div>
+    <div class="result" id="yResult">اكتب سعر العقار والإيجار الشهري ليظهر العائد.</div>
+  </section>
+
+  <div class="prose">
+    <h2>إجمالي وصافي</h2>
+    <p><b>العائد الإجمالي</b> = الإيجار السنوي ÷ سعر العقار × 100. <b>العائد الصافي</b> = (الإيجار المحصّل بعد شهور الفراغ − المصاريف) ÷ السعر × 100.</p>
+    <p>مثال: عقار بـ2,000,000 وإيجار 8,000 شهرياً: الإجمالي 96,000 في السنة، أي 4.8%. لو فيه شهر فراغ و12,000 مصاريف، المحصّل 88,000 والصافي 76,000، أي 3.8%. الفرق بين 4.8 و3.8 هو الفرق بين إعلان العقار وبين ما يدخل جيبك.</p>
+
+    <h2>كيف تقرأ الرقم</h2>
+    <ul>
+      <li>العائد المنخفض يعني سعراً مرتفعاً مقارنة بالإيجار، أو سوقاً يعتمد على ارتفاع السعر لا على الدخل.</li>
+      <li>قارن العائد بتكلفة التمويل. لو الفائدة على القرض 20% والعائد 5%، فالإيجار لا يغطي القرض.</li>
+      <li>سنوات استرداد السعر هي مقلوب العائد الصافي، ومفيدة في المقارنة الطويلة.</li>
+    </ul>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq">
+        <details><summary>كيف أحسب عائد الإيجار؟</summary>
+        <p>اقسم الإيجار السنوي على سعر العقار واضرب في 100. إيجار 96,000 على عقار بـ2,000,000 يعطي عائداً إجمالياً 4.8%.</p></details>
+<details><summary>ما الفرق بين العائد الإجمالي والصافي؟</summary>
+        <p>الصافي يخصم شهور الفراغ والمصاريف السنوية مثل الصيانة والخدمات، ويكون دائماً أقل من الإجمالي.</p></details>
+<details><summary>هل العائد يشمل زيادة قيمة العقار؟</summary>
+        <p>لا. العائد هنا من الإيجار فقط. زيادة السعر مكسب رأسمالي منفصل، ولا يُحسب في العائد.</p></details>
+    </div>
+  </div>
+  <p class="note" style="margin-top:26px">اقرأ أيضاً: <a href="price-per-meter.html">حاسبة سعر المتر المربع لمقارنة العقارات</a></p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">أدوات أخرى على ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="bsa-calculator.html">حاسبة مساحة سطح الجسم</a></h3><p>احسب مساحة سطح الجسم بمعادلة Mosteller وDu Bois من الطول والوزن</p></article>
+      <article class="tool"><h3><a href="age-calculator.html">حاسبة العمر</a></h3><p>عمرك بالسنوات والشهور والأيام.</p></article>
+      <article class="tool"><h3><a href="loan-calculator.html">حاسبة القسط الشهري</a></h3><p>احسب القسط الشهري لأي قرض أو تمويل</p></article>
+      <article class="tool"><h3><a href="currency-rates.html">أسعار العملات مقابل الجنيه</a></h3><p>سعر الدولار واليورو والجنيه الإسترليني والريال والدرهم والدينار الكويت</p></article>
+      <article class="tool"><h3><a href="water-intake.html">حاسبة كمية المياه اليومية</a></h3><p>احسب كمية المياه التي تحتاجها يومياً من وزنك</p></article>
+      <article class="tool"><h3><a href="compress-image.html">ضغط الصور</a></h3><p>قلّل حجم الصور وصغّر أبعادها.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../about.html">عن ToolsyFree</a> | <a href="../privacy.html">سياسة الخصوصية</a> | <a href="../guides.html">شروحات</a> | <a href="../articles.html">مقالات</a></div>
+  <div>© <span id="year"></span> ToolsyFree — أدوات مجانية للجميع</div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/tools/rental-yield.js" defer></script>
+<script src="../assets/hits.js" defer></script>
+</body>
+</html>
