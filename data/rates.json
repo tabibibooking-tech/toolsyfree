@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-13T22:27:05Z",
+  "generated_at": "2026-12-14T07:14:12Z",
   "gold": {
     "source": "xaus.com",
     "source_time": null,
-    "usd_per_oz": 3731.42,
-    "egp_per_gram_24": 6507.32,
-    "usd_egp": 54.2422
+    "usd_per_oz": 3713.59,
+    "egp_per_gram_24": 6458.28,
+    "usd_egp": 54.0918
   },
   "fx": {
     "source": "open.er-api.com",
     "credit": "Rates By exchangerate-api.com",
-    "as_of": "Sun, 13 Dec 2026 00:02:32 +0000",
-    "usd_egp": 54.2422,
+    "as_of": "Mon, 14 Dec 2026 00:02:31 +0000",
+    "usd_egp": 54.0918,
     "egp_per_unit": {
-      "USD": 54.2422,
-      "EUR": 58.5479,
-      "GBP": 70.0993,
-      "SAR": 14.4646,
-      "AED": 14.7698,
-      "KWD": 173.0578
+      "USD": 54.0918,
+      "EUR": 58.3563,
+      "GBP": 69.8888,
+      "SAR": 14.4245,
+      "AED": 14.7289,
+      "KWD": 173.5081
     }
   }
 }
