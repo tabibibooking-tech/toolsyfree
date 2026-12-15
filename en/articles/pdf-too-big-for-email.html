@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A PDF too big for email: how to shrink it</title>
+<meta name="description" content="Email rejected a scanned PDF as too large? The right order to shrink it, the numbers that decide the size, and what to do when the PDF arrives ready-made.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/en/articles/pdf-too-big-for-email.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A PDF too big for email: how to shrink it">
+<meta property="og:description" content="Why a scanned document comes out huge, and the numbers that bring it down.">
+<meta property="og:url" content="https://tabibibooking-tech.github.io/toolsyfree/en/articles/pdf-too-big-for-email.html">
+<meta property="og:image" content="https://tabibibooking-tech.github.io/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"A PDF too big for email: how to shrink it","description":"Email rejected a scanned PDF as too large? The right order to shrink it, the numbers that decide the size, and what to do when the PDF arrives ready-made.","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","mainEntityOfPage":"https://tabibibooking-tech.github.io/toolsyfree/en/articles/pdf-too-big-for-email.html","author":{"@type":"Organization","name":"ToolsyFree"},"publisher":{"@type":"Organization","name":"ToolsyFree"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://tabibibooking-tech.github.io/toolsyfree/en/"},
+{"@type":"ListItem","position":2,"name":"Articles","item":"https://tabibibooking-tech.github.io/toolsyfree/en/articles.html"},
+{"@type":"ListItem","position":3,"name":"A PDF too big","item":"https://tabibibooking-tech.github.io/toolsyfree/en/articles/pdf-too-big-for-email.html"}]}
+]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../index.html">Toolsy<span>Free</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">All tools</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../articles.html" aria-current="page">Articles</a>
+    <a href="../about.html">About</a>
+    <a href="../../index.html" lang="ar" hreflang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../index.html">Home</a><span>›</span><a href="../articles.html">Articles</a><span>›</span>A PDF too big
+</nav>
+
+<main class="wrap narrow">
+  <h1>A PDF too big for email: how to shrink it</h1>
+  <p class="lead">You scan six pages, attach them, and the mail comes back saying the attachment is too large. The number of pages is not the problem. Every page is.</p>
+  <div class="prose">
+<p>A scanned document is a set of images packed into a PDF. Each page is a full-colour picture at high resolution, so a single page lands between 2 and 3 MB and six pages pass 15 MB before you have done anything wrong.</p>
+
+<h2>Where the limit actually is</h2>
+<p>Gmail accepts attachments up to 25 MB. Plenty of company systems and portals cap at 10 MB, and some government portals at 5 MB. Find the real limit before you shrink, so you do not throw away sharpness you did not need to lose. Note too that attachments are encoded on the way out, which adds about a third: a 20 MB file travels closer to 27 MB, which is why some attachments bounce while sitting under the stated limit.</p>
+
+<h2>The steps</h2>
+<ol>
+  <li><b>Scan in the right mode.</b> For ordinary text, scan in black and white or greyscale at 200 dpi instead of colour at 300. The size difference is large and the reading difference is invisible.</li>
+  <li><b>Compress the images before merging.</b> If the document is separate photos, run each through the <a href="../tools/compress-image.html">image compressor</a>: maximum width 1600, format JPG, target size 250 KB. Ten pages at that size come to about 2.5 MB.</li>
+  <li><b>Merge after compressing, not before.</b> Use the <a href="../tools/merge-pdf.html">PDF and image merger</a> and pick the compressed files in order. Merge first and the tool re-encodes the whole document, which usually makes it larger.</li>
+  <li><b>Check the page count.</b> After merging, confirm the count matches what you scanned and that the last page is complete.</li>
+</ol>
+
+<h2>If it is still over the limit</h2>
+<ul>
+  <li><b>Lower the resolution:</b> 150 dpi is enough for a document that will be read on screen.</li>
+  <li><b>Split the file:</b> two reasonable files beat one that bounces, and say in the mail that part two follows.</li>
+  <li><b>If the recipient accepts a link:</b> upload it and send the link. Many official bodies refuse links and insist on an attachment, so ask first.</li>
+</ul>
+
+<h2>When the PDF arrives ready-made</h2>
+<p>The harder case: a PDF someone sent you, or one you downloaded, with no access to the images inside. The tools here compress images and merge files; they do not recompress the pages of an existing PDF. Three ways forward:</p>
+<ul>
+  <li><b>From the phone scanner app:</b> reopen the document and export it at a lower quality, or use the app's own reduce-size option.</li>
+  <li><b>From a computer:</b> print the file to a new PDF at lower quality. Printing passes the pages through the image encoder again, which usually brings text documents down.</li>
+  <li><b>Ask for the original:</b> if the file came from an organisation, ask for a lighter copy or a black-and-white scan.</li>
+</ul>
+<p>If the PDF is only images, use the original images instead: compress them here and merge them again. That gives a smaller and sharper result than recompressing a finished PDF.</p>
+
+<h2>How to check before sending</h2>
+<p>Open the result and zoom into the smallest text on the page: a number or a date. If that is readable, the document is fine. Look at the file size in the details and at the page count. If there is a signature or a stamp, confirm it survived the compression, because that is the first thing to go.</p>
+
+<p><a class="btn" href="../tools/compress-image.html">Compress the document images</a></p>
+<p class="note">Related: <a href="whatsapp-image-compression.html">Why WhatsApp photos lose their text, and how to fix it</a></p>
+  </div>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">Related articles</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="../tools/merge-pdf.html">Open the PDF merger</a></h3><p>The tool</p></article>
+      <article class="tool"><h3><a href="../tools/compress-image.html">The image compressor</a></h3><p>The tool</p></article>
+      <article class="tool"><h3><a href="logo-transparent-background.html">Shrinking a logo without losing transparency</a></h3><p>Logos</p></article>
+      <article class="tool"><h3><a href="whatsapp-image-compression.html">WhatsApp photos and their text</a></h3><p>WhatsApp</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="../index.html">English</a> | <a href="../guides.html">Guides</a> | <a href="../articles.html">Articles</a> | <a href="../about.html">About</a> | <a href="../../index.html" lang="ar" hreflang="ar">العربية</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+</body>
+</html>

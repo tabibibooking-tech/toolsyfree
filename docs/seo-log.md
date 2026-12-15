@@ -7,6 +7,7 @@ Search Console is **not verified yet**. Week 0 of the playbook needs the owner's
 | Week | Date | Indexed | Impressions | Clicks | Best query + position | What changed that week |
 |---|---|---|---|---|---|---|
 | 1 | 2026-12-12 | unknown (no Search Console) | — | — | — | Two articles published in Arabic with English twins (5 new URLs, sitemap 41 → 46). 17 page titles cut to under 60 characters. English site given an articles hub and an Articles link in every nav and footer. |
+| 2 | 2026-12-15 | unknown | — | — | — | Two articles in Arabic and English: a logo shrunk without losing transparency, and a PDF too big for email. Four new URLs, sitemap 82 to 86. |
 
 ## What is measurable without Search Console
 
@@ -32,5 +33,5 @@ Two things this already says: every visit so far is direct or internal, so no se
 
 ## Blocked on the owner
 
-1. **Search Console verification** (Google, then Bing Webmaster Tools which imports it in one click). This is the one thing that turns the rest of the playbook from guesswork into measurement.
+1. **Search Console numbers.** A Google verification file is now in the repo root (`googled190480f36fa1e9a.html`), so the property is probably verified, but the impressions and clicks can only be read by whoever holds the account. Bing Webmaster Tools imports the property in one click once that is done. Until the numbers are read, steps 1 to 3 of the playbook stay guesswork.
 2. **A distribution post.** Playbook step 5 asks for one post a week where Arabic speakers ask questions. That is a public message in the owner's name, so it needs his words or his go-ahead before it goes out.
