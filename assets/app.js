@@ -21,6 +21,10 @@
         card.classList.toggle('hidden', !hit);
         if (hit) shown++;
       });
+      var groups = document.querySelectorAll('.tool-group');
+      Array.prototype.forEach.call(groups, function (g) {
+        g.classList.toggle('hidden', !g.querySelector('[data-key]:not(.hidden)'));
+      });
       if (empty) empty.classList.toggle('hidden', shown !== 0);
       return shown;
     }
