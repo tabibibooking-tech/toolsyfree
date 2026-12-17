@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة جمارك الموبايل من الخارج — احسب تكلفة هاتفك قبل الشراء</title>
+<meta name="description" content="أدخل سعر الهاتف ونسبة الرسوم التي قرأتها من المصدر الرسمي، واحسب التكلفة النهائية بالجنيه قبل أن تشتري من الخارج. بلا تسجيل وبلا رفع بيانات.">
+<link rel="canonical" href="https://tabibibooking-tech.github.io/toolsyfree/customs-phone.html">
+<style>
+:root{--ink:#251f21;--ink2:#585254;--teal:#2f6f60;--line:#eae9ea;--sand:#f7f4f1}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+header{border-bottom:1px solid var(--line);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header a{color:var(--ink);text-decoration:none;font-weight:700}
+header nav a{color:var(--ink2);font-weight:400;font-size:14px;margin-inline-start:14px}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+.lede{color:var(--ink2);margin:0 0 22px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 20px}
+label{display:block;font-size:14px;color:var(--ink2);margin:0 0 6px}
+input{width:100%;padding:11px 12px;border:1px solid #d9d6d4;border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.field{margin-bottom:14px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row .field{flex:1 1 180px;margin-bottom:0}
+button{margin-top:16px;width:100%;padding:13px;border:0;border-radius:10px;background:var(--teal);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.out{margin-top:16px;padding:14px;border-radius:10px;background:var(--sand);display:none}
+.out.on{display:block}
+.out dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:0}
+.out dt{color:var(--ink2);font-size:14px}
+.out dd{margin:0;font-weight:700}
+h2{font-size:18px;margin:26px 0 8px}
+p,li{font-size:15.5px}
+.note{background:var(--sand);border-inline-start:3px solid var(--teal);padding:12px 14px;border-radius:8px;font-size:14.5px}
+.warn{background:#fdf1f1;border-inline-start:3px solid #ed313e;padding:12px 14px;border-radius:8px;font-size:14.5px}
+footer{border-top:1px solid var(--line);margin-top:34px;padding-top:12px;color:var(--ink2);font-size:13.5px}
+</style>
+</head>
+<body>
+<header>
+  <a href="/toolsyfree/">ToolsyFree</a>
+  <nav><a href="/toolsyfree/">كل الأدوات</a><a href="/toolsyfree/#money">أدوات المال والأعمال</a></nav>
+</header>
+<main>
+<h1>حاسبة جمارك الموبايل من الخارج</h1>
+<p class="lede">التكلفة النهائية لهاتف تشتريه من الخارج = سعره + الشحن + الرسوم. أدخل الأرقام التي تعرفها، واحسب قبل أن تدفع.</p>
+
+<section class="card" aria-labelledby="calc-title">
+  <h2 id="calc-title" style="margin-top:0">احسب تكلفة هاتفك</h2>
+  <div class="field">
+    <label for="price">سعر الهاتف (بالجنيه)</label>
+    <input id="price" type="number" inputmode="decimal" min="0" step="1" placeholder="مثال: 25000">
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="shipping">الشحن (بالجنيه)</label>
+      <input id="shipping" type="number" inputmode="decimal" min="0" step="1" placeholder="0">
+    </div>
+    <div class="field">
+      <label for="rate">نسبة الرسوم التي قرأتها (٪)</label>
+      <input id="rate" type="number" inputmode="decimal" min="0" max="100" step="0.1" placeholder="مثال: 30">
+    </div>
+  </div>
+  <button id="go" type="button">احسب التكلفة</button>
+  <div class="out" id="out" aria-live="polite">
+    <dl>
+      <dt>سعر الهاتف</dt><dd id="o-price">—</dd>
+      <dt>الشحن</dt><dd id="o-ship">—</dd>
+      <dt>الرسوم</dt><dd id="o-duty">—</dd>
+      <dt>التكلفة النهائية</dt><dd id="o-total">—</dd>
+    </dl>
+  </div>
+</section>
+
+<h2>من أين تأتي نسبة الرسوم؟</h2>
+<p>النسبة ليست رقماً ثابتاً يُحفظ. هي تتغير بحسب نوع الجهاز وسعره وتاريخ الشراء وحالة الإعفاء الشخصي. لذلك الحاسبة لا تخترع نسبة: هي تضرب النسبة التي تدخلها أنت، وتجمعها مع السعر والشحن، حتى ترى التكلفة كاملة قبل الشراء.</p>
+<p>الرقم الرسمي لجهازك تحديداً يُقرأ من مصدره: تطبيق «تليفوني» التابع للجهة الحكومية، أو مصلحة الجمارك. اقرأ الرقم هناك، ثم أدخله هنا.</p>
+
+<h2>أخطاء تتكرر</h2>
+<ul>
+  <li>حساب الرسوم على سعر مكتوب في فاتورة أقل من الحقيقي؛ الجهة الرسمية لا تعتمد الفاتورة وحدها.</li>
+  <li>نسيان الشحن، وهو يدخل في التكلفة النهائية دائماً.</li>
+  <li>الاعتماد على نسبة من منشور قديم. القواعد تتغير، والرقم يُقرأ في يوم الشراء.</li>
+  <li>مقارنة سعر الخارج بسعر المحلي دون حساب الشحن والرسوم؛ الفرق الحقيقي هو التكلفة النهائية.</li>
+</ul>
+
+<div class="note">لو الفرق بين التكلفة النهائية من الخارج وسعر الجهاز في مصر أقل من ١٠٪، فالضمان المحلي وسرعة الاستبدال يستحقان الفرق في الغالب.</div>
+<div class="warn">هذه الصفحة أداة حساب، وليست نصاً رسمياً ولا بديلاً عن الجهة المختصة. الرقم المعتمد هو ما يظهر لك في مصلحة الجمارك أو تطبيقها.</div>
+
+<footer>
+  <p>الحساب يتم في متصفحك، ولا يُرسل أي رقم إلى أي خادم. آخر مراجعة للصفحة: ١٨ ديسمبر ٢٠٢٦.</p>
+</footer>
+</main>
+<script>
+(function(){
+  var f=function(n){return n.toLocaleString('ar-EG',{maximumFractionDigits:0})+' ج.م';};
+  document.getElementById('go').addEventListener('click',function(){
+    var p=parseFloat(document.getElementById('price').value)||0;
+    var s=parseFloat(document.getElementById('shipping').value)||0;
+    var r=parseFloat(document.getElementById('rate').value);
+    if(!p){document.getElementById('price').focus();return;}
+    if(isNaN(r)){document.getElementById('rate').focus();return;}
+    var duty=(p+s)*(r/100);
+    document.getElementById('o-price').textContent=f(p);
+    document.getElementById('o-ship').textContent=f(s);
+    document.getElementById('o-duty').textContent=f(duty);
+    document.getElementById('o-total').textContent=f(p+s+duty);
+    document.getElementById('out').classList.add('on');
+  });
+})();
+</script>
+</body>
+</html>
