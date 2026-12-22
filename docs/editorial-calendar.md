@@ -1,6 +1,6 @@
 # Articles: rhythm and the queue
 
-**الخلاصة بالعربية:** مقالان كل أسبوع، الثلاثاء والجمعة، من 450 إلى 700 كلمة، كل مقال يبدأ من مشكلة حقيقية وينتهي بأداة. نُشرت الدفعة الأولى (8 مقالات) في `/articles/`. الجدول أدناه يحتوي 20 عنواناً قادماً يكفي 10 أسابيع.
+**الخلاصة بالعربية:** مقالان كل أسبوع، الثلاثاء والجمعة، من 450 إلى 700 كلمة، كل مقال يبدأ من مشكلة حقيقية وينتهي بأداة. نُشرت الدفعة الأولى (8 مقالات) في `/articles/`. الجدول أدناه يحتوي 18 عنواناً قادماً بعد الدفعة الرابعة.
 
 ## The rhythm
 
@@ -49,13 +49,24 @@ Both have English twins in `/en/articles/` (`whatsapp-image-compression.html`, `
 
 English twins in `/en/articles/`. Both articles carry a "مقالات مرتبطة" block, like the rest of the site.
 
+### Published (batch four, 2026-12-22)
+
+| Date | Article | Tool | Query it aims at |
+|---|---|---|---|
+| 2026-12-22 | `scan-images-one-pdf.html` | merge | دمج صور المسح الضوئي في مستند واحد |
+| 2026-12-22 | `cv-pages-order.html` | merge | ترتيب أوراق السيرة الذاتية |
+
+English twins in `/en/articles/` (`scan-images-one-pdf.html`, `cv-pages-order.html`). Sitemap 87 to 91.
+
+Queue note: the password-protected PDF item is deferred. Advice for stripping protection from a file is a bypass recommendation we do not want to publish; it can come back only as "the portal wants an unlocked PDF" limited to files you own, and only if it can be written without telling anyone how to open a file that is not theirs.
+
 ## The next 20
 
 **Weeks 1–4 (image and PDF, the two tools people search for most)**
 
-1. دمج صور المسح الضوئي في مستند واحد للطباعة — merge
-2. ملف PDF محمي بكلمة سر: كيف تدمجه أو تزيل الحماية — merge
-3. ترتيب أوراق السيرة الذاتية في ملف واحد: ما يقرأه المسؤول أولاً — merge
+1. ~~دمج صور المسح الضوئي في مستند واحد للطباعة~~ — نُشر 2026-12-22
+2. ملف PDF محمي بكلمة سر — مؤجّل (انظر ملاحظة الدفعة الرابعة)
+3. ~~ترتيب أوراق السيرة الذاتية في ملف واحد~~ — نُشر 2026-12-22
 
 **Weeks 5–8 (QR and everyday calculations)**
 

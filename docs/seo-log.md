@@ -8,10 +8,11 @@ Search Console is **not verified yet**. Week 0 of the playbook needs the owner's
 |---|---|---|---|---|---|---|
 | 1 | 2026-12-12 | unknown (no Search Console) | — | — | — | Two articles published in Arabic with English twins (5 new URLs, sitemap 41 → 46). 17 page titles cut to under 60 characters. English site given an articles hub and an Articles link in every nav and footer. |
 | 2 | 2026-12-15 | unknown | — | — | — | Two articles in Arabic and English: a logo shrunk without losing transparency, and a PDF too big for email. Four new URLs, sitemap 82 to 86. |
+| 3 | 2026-12-22 | property verified, 1 indexed page of 87 | — | — | — | Two articles in Arabic and English on merging scanned pages and on CV page order. Four new URLs, sitemap 87 to 91. customs-phone.html added to the sitemap. Search Console now shows the real bottleneck: Google cannot fetch /sitemap.xml on any of the three properties (Couldn't fetch since 15 Dec), so almost nothing is discovered. Requested a recrawl of the homepage, the only indexed page, to get the internal links followed. |
 
 ## What is measurable without Search Console
 
-- **Sitemap URL count.** 46 after this week. Every URL resolves to a real file; the checker that verifies this lives in the weekly routine.
+- **Sitemap URL count.** 91 after this week. Every URL resolves to a real file; the checker that verifies this lives in the weekly routine.
 - **Live status.** Every page returns 200 on GitHub Pages.
 - **Referrer counter.** `assets/hits.js` writes `slug__channel` keys to a free hit counter. It shows which channel sent a visitor, not how many people searched. Read it when a distribution post goes out.
 
