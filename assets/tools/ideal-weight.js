@@ -71,8 +71,8 @@
     out.className = 'result ok';
     out.innerHTML =
       '<span class="kv" style="border:0;padding:0"><span>المدى الصحي لطول ' + fmt(h, 0) + ' سم</span></span>' +
-      '<span class="big">' + fmt(r.lowKg, 1) + ' – ' + fmt(r.highKg, 1) + ' كجم</span>' +
-      '<div class="kv"><span>بالرطل</span><b>' + fmt(r.lowLb, 0) + ' – ' + fmt(r.highLb, 0) + ' رطل</b></div>' +
+      '<span class="big"><span dir="ltr">' + fmt(r.lowKg, 1) + ' – ' + fmt(r.highKg, 1) + '</span> كجم</span>' +
+      '<div class="kv"><span>بالرطل</span><b><span dir="ltr">' + fmt(r.lowLb, 0) + ' – ' + fmt(r.highLb, 0) + '</span> رطل</b></div>' +
       (r.devineKg === null
         ? '<p class="note">معادلة ديفاين المرجعية مبنية لأطوال 152 سم وأكثر، فالأداة تعرض المدى الصحي فقط لطولك.</p>'
         : '<div class="kv"><span>وزن مرجعي (ديفاين)</span><b>' + fmt(r.devineKg, 1) + ' كجم</b></div>') +
