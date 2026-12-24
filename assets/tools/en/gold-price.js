@@ -77,7 +77,10 @@
     if (stampEl) {
       var when = new Date(Date.parse(data.generated_at));
       var txt = isNaN(when.getTime()) ? 'unknown time' :
-        when.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Cairo' });
+        when.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', hour12: false, timeZone: 'Africa/Cairo' });
+      stampEl.setAttribute('dir', 'ltr');
+      stampEl.style.direction = 'ltr';
+      stampEl.style.unicodeBidi = 'plaintext';
       stampEl.textContent = 'Last updated: ' + txt + ' — ' + ageText(data.generated_at) +
         (g.source ? ' — source: ' + g.source : '');
     }
