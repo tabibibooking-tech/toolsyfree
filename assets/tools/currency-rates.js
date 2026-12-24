@@ -60,7 +60,8 @@
       var when = new Date(Date.parse(data.generated_at));
       var txt = isNaN(when.getTime()) ? 'وقت غير معروف' :
         when.toLocaleString('ar-EG', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Cairo' });
-      stampEl.textContent = 'آخر تحديث: ' + txt + ' — ' + ageText(data.generated_at);
+      stampEl.textContent = 'آخر تحديث: ' + txt + ' — ' + ageText(data.generated_at) +
+        (data.fx && data.fx.source ? ' — المصدر: ' + data.fx.source : '');
     }
     if (noteEl) {
       var age = (Date.now() - Date.parse(data.generated_at)) / 3600000;
