@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T07:58:58Z",
+  "generated_at": "2026-12-24T19:36:01Z",
   "gold": {
-    "source": "api.gold-api.com",
-    "source_time": "2026-12-24T07:58:39Z",
-    "usd_per_oz": 3657.3,
-    "egp_per_gram_24": 6337.53,
+    "source": "xaus.com",
+    "source_time": null,
+    "usd_per_oz": 3636.99,
+    "egp_per_gram_24": 6302.33,
     "usd_egp": 53.8974
   },
   "fx": {
