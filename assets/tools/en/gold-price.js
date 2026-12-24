@@ -77,7 +77,7 @@
     if (stampEl) {
       var when = new Date(Date.parse(data.generated_at));
       var txt = isNaN(when.getTime()) ? 'unknown time' :
-        when.toLocaleString('ar-EG', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Cairo' });
+        when.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Cairo' });
       stampEl.textContent = 'Last updated: ' + txt + ' — ' + ageText(data.generated_at) +
         (g.source ? ' — source: ' + g.source : '');
     }
