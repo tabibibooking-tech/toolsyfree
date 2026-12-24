@@ -70,7 +70,7 @@
     html += '<div class="kv"><span>Spot price per ounce</span><b>$' + fmt(g.usd_per_oz, 2) + '</b></div>';
     if (g.usd_egp) html += '<div class="kv"><span>Dollar rate used</span><b>' + fmt(g.usd_egp, 2) + ' EGP</b></div>';
     box.className = 'result ok';
-    box.innerHTML = '<span class="kv" style="border:0;padding:0"><span>Price per gram in pounds (converted spot)</span></span>' +
+    box.innerHTML = '<span class="kv" style="border:0;padding:0"><span>Price per gram in Egyptian pounds (EGP), converted from the global spot</span></span>' +
       '<span class="big">' + fmt(k.k21, 0) + '</span>' +
       '<p class="note" style="margin-top:0">21k — the number people ask for</p>' + html;
 

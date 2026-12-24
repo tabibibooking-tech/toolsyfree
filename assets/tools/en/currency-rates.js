@@ -54,7 +54,7 @@
     if (!shown) throw new Error('no rates');
 
     box.className = 'result ok';
-    box.innerHTML = '<span class="kv" style="border:0;padding:0"><span>What one unit is worth in pounds</span></span>' + rows;
+    box.innerHTML = '<span class="kv" style="border:0;padding:0"><span>What one unit is worth in Egyptian pounds (EGP)</span></span>' + rows;
 
     if (stampEl) {
       var when = new Date(Date.parse(data.generated_at));
