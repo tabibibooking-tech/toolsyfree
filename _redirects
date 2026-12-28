@@ -1,0 +1,3 @@
+# ToolsyFree على Cloudflare Pages: الموقع مخدوم تحت /toolsyfree/ زي عنوانه الأساسي
+/                /toolsyfree/            301
+/toolsyfree/*    /:splat                 200
