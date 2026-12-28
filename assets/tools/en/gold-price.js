@@ -102,6 +102,8 @@
   }
 
   var url = box.getAttribute('data-src') || '../data/rates.json';
+  // كسر أي كاش على الحافة: الملف بيتحدث مرتين يومياً، ولازم الرقم اللي يظهر يكون آخر نسخة
+  url += (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + Date.now();
   fetch(url, { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(render)
