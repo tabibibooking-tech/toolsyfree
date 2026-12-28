@@ -1,3 +1,5 @@
-# ToolsyFree على Cloudflare Pages: الموقع مخدوم تحت /toolsyfree/ زي عنوانه الأساسي
+# Cloudflare Pages: the site is published inside /toolsyfree/, so the bare
+# domain has to land there. Do not add a /toolsyfree/* rewrite here: with the
+# site already living in that folder, a rewrite sends prefixed URLs to the
+# unprefixed ones and drops the canonical prefix.
 /                /toolsyfree/            301
-/toolsyfree/*    /:splat                 200
