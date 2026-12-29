@@ -24,7 +24,7 @@ header.site{background:var(--dark);color:#fff;padding:14px max(20px,calc((100% -
 .logo span{color:#a7a3ff}
 header.site nav{display:flex;gap:18px;flex-wrap:wrap}
 header.site nav a{color:#dbe4f0;text-decoration:none;font-size:14px;word-spacing:.4em}
-header.site nav a:hover,header.site nav a[aria-current="page"]{color:#fff;text-decoration:underline}
+header.site nav a:hover,header.site nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 
 /* hero */
 .hero{background:linear-gradient(130deg,#171f35,#302b78);color:#fff;padding:56px 20px 48px;text-align:center}
