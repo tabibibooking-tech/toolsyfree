@@ -23,7 +23,7 @@ header.site{background:var(--dark);color:#fff;padding:14px max(20px,calc((100% -
 .logo{font-size:23px;font-weight:900;letter-spacing:-1px;color:#fff;text-decoration:none}
 .logo span{color:#a7a3ff}
 header.site nav{display:flex;gap:18px;flex-wrap:wrap}
-header.site nav a{color:#dbe4f0;text-decoration:none;font-size:14px}
+header.site nav a{color:#dbe4f0;text-decoration:none;font-size:14px;word-spacing:.14em}
 header.site nav a:hover,header.site nav a[aria-current="page"]{color:#fff;text-decoration:underline}
 
 /* hero */
