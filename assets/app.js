@@ -23,6 +23,7 @@
       });
       var groups = document.querySelectorAll('.tool-group');
       Array.prototype.forEach.call(groups, function (g) {
+        if (g.hasAttribute('data-featured')) { g.classList.toggle('hidden', q.length > 0); return; }
         g.classList.toggle('hidden', !g.querySelector('[data-key]:not(.hidden)'));
       });
       if (empty) empty.classList.toggle('hidden', shown !== 0);
