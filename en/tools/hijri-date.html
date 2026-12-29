@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hijri date converter: Gregorian to Hijri and back | ToolsyFree</title>
+<meta name="description" content="Convert a date between the Gregorian and Hijri calendars in both directions, with the weekday and the length of the Hijri month, computed from the arithmetic Islamic calendar.">
+<link rel="canonical" href="https://toolsyfree.pages.dev/toolsyfree/en/tools/hijri-date">
+<link rel="alternate" hreflang="ar" href="https://toolsyfree.pages.dev/toolsyfree/tools/hijri-date">
+<link rel="alternate" hreflang="en" href="https://toolsyfree.pages.dev/toolsyfree/en/tools/hijri-date">
+<link rel="alternate" hreflang="x-default" href="https://toolsyfree.pages.dev/toolsyfree/tools/hijri-date">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Hijri date converter — ToolsyFree">
+<meta property="og:description" content="Gregorian to Hijri and Hijri to Gregorian, with the weekday and the length of the Hijri month.">
+<meta property="og:url" content="https://toolsyfree.pages.dev/toolsyfree/en/tools/hijri-date">
+<meta property="og:image" content="https://toolsyfree.pages.dev/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Hijri date converter — ToolsyFree","url":"https://toolsyfree.pages.dev/toolsyfree/en/tools/hijri-date.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"Converts dates between the Hijri and Gregorian calendars using the arithmetic Islamic calendar, with the weekday and the Hijri month length."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://toolsyfree.pages.dev/toolsyfree/"},{"@type":"ListItem","position":2,"name":"Hijri date converter","item":"https://toolsyfree.pages.dev/toolsyfree/en/tools/hijri-date.html"}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">Toolsy<span>Free</span></a>
+  <nav aria-label="Main menu">
+    <a href="../">All tools</a>
+    <a href="../guides">Guides</a>
+    <a href="../articles">Articles</a>
+    <a href="../about">About</a>
+    <a href="../../tools/hijri-date" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../">Home</a><span>›</span>Hijri date converter
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Hijri date converter</h1>
+  <p class="lead">Convert in both directions between the Gregorian and Hijri calendars, with the weekday and the length of the Hijri month, so you get the exact date rather than an approximation.</p>
+
+  <p style="background:#eef6ff;border:1px solid #bcd9f7;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.9;margin:0 0 20px">
+    <b>How it computes:</b> the arithmetic Islamic calendar, with months of 29 or 30 days, years of 354 or 355 days, and a 30-year cycle holding 11 leap years, converted through the Julian day number. Egypt's official calendar follows the crescent sighting, so it can differ by a day:
+    1 Ramadan 1447 falls on <b>18 February 2026</b> arithmetically, while Dar al-Ifta announced the first of Ramadan as <b>Thursday 19 February 2026</b>. Check the official calendar when the date carries a religious or legal obligation.
+    <b>Last checked: 29 December 2026.</b>
+  </p>
+
+  <section class="toolbox" aria-labelledby="hj1">
+    <h2 id="hj1">Gregorian to Hijri</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="hjGDay">Day</label>
+        <input class="field" id="hjGDay" type="text" inputmode="numeric" placeholder="29">
+      </div>
+      <div>
+        <label class="lbl" for="hjGMon">Month</label>
+        <input class="field" id="hjGMon" type="text" inputmode="numeric" placeholder="12">
+      </div>
+      <div>
+        <label class="lbl" for="hjGYear">Year</label>
+        <input class="field" id="hjGYear" type="text" inputmode="numeric" placeholder="2026">
+      </div>
+    </div>
+    <p><button class="btn" id="hjToday" type="button">Use today's date</button></p>
+    <div class="result" id="hjGResult">Enter a Gregorian date to see the result.</div>
+  </section>
+
+  <section class="toolbox" aria-labelledby="hj2" style="margin-top:22px">
+    <h2 id="hj2">Hijri to Gregorian</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="hjHDay">Day</label>
+        <input class="field" id="hjHDay" type="text" inputmode="numeric" placeholder="1">
+      </div>
+      <div>
+        <label class="lbl" for="hjHMon">Month</label>
+        <select class="field" id="hjHMon">
+          <option value="1">Muharram</option>
+          <option value="2">Safar</option>
+          <option value="3">Rabi al-Awwal</option>
+          <option value="4">Rabi al-Thani</option>
+          <option value="5">Jumada al-Ula</option>
+          <option value="6">Jumada al-Akhirah</option>
+          <option value="7">Rajab</option>
+          <option value="8">Shaban</option>
+          <option value="9" selected>Ramadan</option>
+          <option value="10">Shawwal</option>
+          <option value="11">Dhu al-Qadah</option>
+          <option value="12">Dhu al-Hijjah</option>
+        </select>
+      </div>
+      <div>
+        <label class="lbl" for="hjHYear">Year</label>
+        <input class="field" id="hjHYear" type="text" inputmode="numeric" placeholder="1448">
+      </div>
+    </div>
+    <div class="result" id="hjHResult">Enter a Hijri date to see the result.</div>
+  </section>
+
+  <div class="prose">
+    <h2>How the conversion works</h2>
+    <p>It is arithmetic, not a lookup. Every Gregorian date becomes a single continuous number, the Julian day number, and the Hijri date is derived from it: a Hijri month averages 29.5 days, a lunar year is 354 days, and a 30-year cycle holds 11 leap years of 355 days. A year is leap when (11 × year + 14) mod 30 is under 11, which is what decides the length of Shaban and Dhu al-Hijjah.</p>
+    <p>That is why no Hijri month has a fixed length: a month is 29 or 30 days depending on where it sits in the cycle, and the calculator tells you the length of the month you asked about and whether the year is leap.</p>
+
+    <h2>Why it can differ from the official calendar</h2>
+    <p>The official calendar in Egypt and Saudi Arabia follows the sighting of the crescent, or astronomical calculations of conjunction, which lets a month begin a day earlier or later than the arithmetic result. A worked example: 1 Ramadan 1447 is 18 February 2026 arithmetically, while Egypt's Dar al-Ifta announced the first of Ramadan as Thursday 19 February 2026.</p>
+    <p>So for worship, contracts or official deadlines, treat the result as an estimate and check the official calendar. For recording a birth date or converting an old date, the arithmetic calendar is the more consistent of the two, because it does not depend on sighting records.</p>
+
+    <h2>Common uses</h2>
+    <ul>
+      <li><b>Birth dates in Hijri</b>, which Egyptian official forms ask for in both calendars.</li>
+      <li><b>Religious dates</b>: Ramadan, the two Eids, Ashura and the white days, with the official calendar checked for fasting and prayer.</li>
+      <li><b>Contracts and minutes</b> that carry the Hijri date alongside the Gregorian one.</li>
+      <li><b>Hijri age</b>: a Hijri year is about 11 days shorter, so Hijri age runs ahead of Gregorian age.</li>
+    </ul>
+
+    <h2>Frequently asked</h2>
+    <div class="faq">
+      <details><summary>How do I convert a Gregorian date to Hijri?</summary>
+      <p>Enter the day, month and year in the first panel. The calculation uses the arithmetic Islamic calendar: months of 29 or 30 days, years of 354 or 355 days, and a 30-year cycle with 11 leap years.</p></details>
+      <details><summary>Why can it be a day off the official calendar?</summary>
+      <p>The official calendar follows the crescent sighting while the arithmetic one follows a fixed cycle, so they can differ by a day. Example: 1 Ramadan 1447 is 18 February 2026 arithmetically; Dar al-Ifta announced Thursday 19 February 2026.</p></details>
+      <details><summary>Is a Hijri year always 354 days?</summary>
+      <p>No. It is 354 days in ordinary years and 355 in leap years, and 11 of every 30 years are leap. The calculator tells you whether the year is leap and how long the month is.</p></details>
+      <details><summary>Which Hijri month is longest?</summary>
+      <p>A Hijri month is either 29 or 30 days and no month is fixed; the length depends on its position in the cycle. The calculator shows the length for the year you enter.</p></details>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:26px">Read next: <a href="age-calculator">the age calculator</a> for your age in years, months and days.</p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">More tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="age-calculator">Age calculator</a></h3><p>Your age in years, months and days.</p></article>
+      <article class="tool"><h3><a href="salary-net">Net salary calculator</a></h3><p>Gross to net after insurance and tax in Egypt.</p></article>
+      <article class="tool"><h3><a href="currency-rates">Currency rates today</a></h3><p>Dollar, riyal and euro against the pound.</p></article>
+      <article class="tool"><h3><a href="percentage">Percentage calculator</a></h3><p>Increases, decreases and a share of a number.</p></article>
+      <article class="tool"><h3><a href="word-counter">Word counter</a></h3><p>Words and characters in a text.</p></article>
+      <article class="tool"><h3><a href="qr-code">QR code generator</a></h3><p>A QR code for any link or text.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="https://toolsystore.vercel.app/">Digital tools store · every tool and service in one place</a></div>
+  <div class="row"><a href="../about">About ToolsyFree</a> | <a href="../privacy">Privacy</a> | <a href="../guides">Guides</a> | <a href="../articles">Articles</a></div>
+  <div class="row"><a href="https://tabibibooking-tech.github.io/Kalemati/">Kalemati — Arabic text tools</a> | <a href="https://tabibibooking-tech.github.io/Alif/">Alif — learn the Arabic letters</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/hijri-date.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+<script data-goatcounter="https://mimoprojects-toolsyfree.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
