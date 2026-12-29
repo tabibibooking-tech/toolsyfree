@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Egypt net salary calculator: gross to net after tax and insurance | ToolsyFree</title>
+<meta name="description" content="Enter your monthly gross salary in Egypt to see the net after social insurance and payroll tax, using the current bands and contributory wage limits, with every deduction broken out.">
+<link rel="canonical" href="https://toolsyfree.pages.dev/toolsyfree/en/tools/salary-net">
+<link rel="alternate" hreflang="ar" href="https://toolsyfree.pages.dev/toolsyfree/tools/salary-net">
+<link rel="alternate" hreflang="en" href="https://toolsyfree.pages.dev/toolsyfree/en/tools/salary-net">
+<link rel="alternate" hreflang="x-default" href="https://toolsyfree.pages.dev/toolsyfree/tools/salary-net">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToolsyFree">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Egypt net salary calculator — ToolsyFree">
+<meta property="og:description" content="From gross to net: social insurance and payroll tax with the current bands and contributory wage limits.">
+<meta property="og:url" content="https://toolsyfree.pages.dev/toolsyfree/en/tools/salary-net">
+<meta property="og:image" content="https://toolsyfree.pages.dev/toolsyfree/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Egypt net salary calculator — ToolsyFree","url":"https://toolsyfree.pages.dev/toolsyfree/en/tools/salary-net.html","applicationCategory":"FinanceApplication","operatingSystem":"Web browser","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"Calculates Egyptian net pay after the employee social insurance share and payroll tax under Income Tax Law 91 of 2005 as amended by Law 7 of 2024."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ToolsyFree","item":"https://toolsyfree.pages.dev/toolsyfree/"},{"@type":"ListItem","position":2,"name":"Net salary calculator","item":"https://toolsyfree.pages.dev/toolsyfree/en/tools/salary-net.html"}]}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="../">Toolsy<span>Free</span></a>
+  <nav aria-label="Main menu">
+    <a href="../">All tools</a>
+    <a href="../guides">Guides</a>
+    <a href="../articles">Articles</a>
+    <a href="../about">About</a>
+    <a href="../../tools/salary-net" hreflang="ar" lang="ar">العربية</a>
+  </nav>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="../">Home</a><span>›</span>Net salary calculator
+</nav>
+
+<main class="wrap toolpage">
+  <h1>Egypt net salary calculator</h1>
+  <p class="lead">Enter your monthly gross salary to see what actually lands: social insurance and payroll tax, with every deduction and the tax band it came from broken out.</p>
+
+  <p style="background:#eef6ff;border:1px solid #bcd9f7;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.9;margin:0 0 20px">
+    <b>Where the numbers come from:</b> the tax bands and the personal exemption are Articles 8 and 13 of Income Tax Law 91 of 2005, as replaced by Law 7 of 2024 (Official Gazette, 21 February 2024, applying to salaries from 1 March 2024).
+    The contributory wage limits and the employee share come from Social Insurance Law 148 of 2019 and the National Authority for Social Insurance announcement of 22 December 2026 raising the limits from 1 January 2027.
+    <b>Figures last checked: 29 December 2026.</b>
+  </p>
+
+  <section class="toolbox" aria-labelledby="sn1">
+    <h2 id="sn1">Salary and allowances</h2>
+    <div class="fieldgrid">
+      <div>
+        <label class="lbl" for="salGross">Monthly gross salary (EGP)</label>
+        <input class="field" id="salGross" type="text" inputmode="decimal" placeholder="10000">
+      </div>
+      <div>
+        <label class="lbl" for="salAllow">Monthly allowances outside insurance (optional)</label>
+        <input class="field" id="salAllow" type="text" inputmode="decimal" placeholder="0">
+      </div>
+      <div>
+        <label class="lbl" for="salPeriod">Year's rules</label>
+        <select class="field" id="salPeriod">
+          <option value="y2026" selected>2026 (in force now)</option>
+          <option value="y2027">2027 (from 1 January)</option>
+        </select>
+      </div>
+    </div>
+    <div class="result" id="salResult">Enter your monthly gross salary to see the result.</div>
+    <details style="margin-top:14px">
+      <summary style="cursor:pointer;font-weight:600">Advanced: change the figures if the law changes</summary>
+      <div class="fieldgrid" style="margin-top:12px">
+        <div>
+          <label class="lbl" for="salMin">Minimum contributory wage (EGP/month)</label>
+          <input class="field" id="salMin" type="text" inputmode="decimal">
+        </div>
+        <div>
+          <label class="lbl" for="salMax">Maximum contributory wage (EGP/month)</label>
+          <input class="field" id="salMax" type="text" inputmode="decimal">
+        </div>
+        <div>
+          <label class="lbl" for="salRate">Employee insurance share (%)</label>
+          <input class="field" id="salRate" type="text" inputmode="decimal">
+        </div>
+        <div>
+          <label class="lbl" for="salExempt">Annual personal exemption (EGP)</label>
+          <input class="field" id="salExempt" type="text" inputmode="decimal">
+        </div>
+      </div>
+      <p class="note">The defaults are the figures in force, and they change with the year selector above. If a new law lands, edit them here instead of waiting for the site to be updated.</p>
+    </details>
+  </section>
+
+  <div class="prose">
+    <h2>How net pay is worked out</h2>
+    <p>Three steps, in order. First the contributory wage, which is the base insurance is charged on and is not necessarily your gross: it is clamped between a published minimum and maximum, 2,700 and 16,700 EGP a month through 2026. Second the employee share, 11% of the contributory wage, deducted before tax. Third payroll tax, charged on annual income after insurance and after the 20,000 EGP personal exemption, then divided by 12 for the payslip.</p>
+    <p>On a 10,000 EGP salary: the contributory wage is 10,000, insurance is 1,100 a month (13,200 a year). Annual income 120,000 minus 13,200 is 106,800, minus the 20,000 exemption leaves 86,800 taxable. Tax on that is 1,500 + 2,250 + 3,360 = 7,110 a year, or 592.5 a month. Net: 10,000 − 1,100 − 592.5 = 8,307.5 EGP.</p>
+
+    <h2>The payroll tax bands</h2>
+    <p>Bands apply to annual net income after the exemption, each one only to the slice inside it:</p>
+    <ul>
+      <li>Up to 40,000 EGP: exempt (0%).</li>
+      <li>40,000 to 55,000: 10%.</li>
+      <li>55,000 to 70,000: 15%.</li>
+      <li>70,000 to 200,000: 20%.</li>
+      <li>200,000 to 400,000: 22.5%.</li>
+      <li>Above 400,000: 25%.</li>
+    </ul>
+    <p>High incomes have a second rule in the same article: once annual net income passes 600,000 EGP the exempt band drops away and the calculation starts from the first pound at a higher rate. From 600,000 to 700,000 the first 55,000 is taxed at 10%; 700,000 to 800,000 the first 70,000 at 15%; 800,000 to 900,000 the first 200,000 at 20%; 900,000 to 1,200,000 the first 400,000 at 22.5%; above 1,200,000 the first 1,200,000 at 25% and the rest at 27.5%. The calculator applies the whole table, so incomes in that range come out under the right rule.</p>
+    <p>In every case annual net income is rounded down to the nearest 10 EGP before tax is worked out, which is what this does.</p>
+
+    <h2>Contributory wage, and the change coming</h2>
+    <p>The contributory wage is fixed at January's wage each year and stays fixed until the following January, which is why insurance often does not move when a July raise lands. On 22 December 2026 the National Authority for Social Insurance announced that from 1 January 2027 the minimum rises from 2,700 to 3,200 EGP and the maximum from 16,700 to 19,300 EGP, and that the total old-age, disability and death contribution rises to 22% (12.5% employer, 9.5% employee), making the employee share 11.5%. Pick 2027 above to see the difference on your salary.</p>
+
+    <h2>What this calculator does not do</h2>
+    <ul>
+      <li><b>Tax-exempt allowances.</b> Some allowances have their own treatment and it varies by employer. Only allowances outside insurance are accepted here.</li>
+      <li><b>Variable bonuses and incentives.</b> The calculation assumes the same gross for 12 months; bonuses are taxable like salary and change the figure.</li>
+      <li><b>The annual true-up.</b> If payroll withheld wrongly in some months, the year-end settlement corrects it.</li>
+      <li><b>Freelancers and professionals.</b> They have a different schedule and expense treatment; this is for a salaried employee on a payslip.</li>
+    </ul>
+    <p>The result is an estimate and the final figure is your payroll accountant's. If your payslip differs by a lot, the likely reason is that their contributory wage is not your gross, or that an allowance is treated differently.</p>
+
+    <h2>Frequently asked</h2>
+    <div class="faq">
+      <details><summary>How is Egyptian net salary calculated?</summary>
+      <p>Net = gross − employee social insurance − payroll tax. Insurance is 11% of the contributory wage (between 2,700 and 16,700 EGP a month in 2026), and tax is charged annually after insurance and the 20,000 EGP personal exemption, then divided by 12.</p></details>
+      <details><summary>What is the contributory wage?</summary>
+      <p>The base insurance is charged on, not necessarily your gross: it is clamped at a minimum of 2,700 EGP and a maximum of 16,700 EGP a month in 2026, rising to 3,200 and 19,300 from 1 January 2027.</p></details>
+      <details><summary>Do allowances count towards insurance?</summary>
+      <p>Some allowances sit outside the contributory wage and some do not, and it varies by employer. Put the ones outside insurance in their own field and insurance is charged on the rest.</p></details>
+      <details><summary>Why does tax jump at higher incomes?</summary>
+      <p>Once annual net income passes 600,000 EGP the exempt band drops away and the calculation starts from the first pound at a higher rate. The calculator applies the official table in full, so both ranges come out right.</p></details>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:26px">Read next: <a href="currency-rates">today's currency rates</a> and <a href="gold-price">today's gold price</a> for how inflation is moving against your salary.</p>
+
+  <section style="margin-top:34px">
+    <h2 style="font-size:20px">More tools on ToolsyFree</h2>
+    <div class="grid">
+      <article class="tool"><h3><a href="age-calculator">Age calculator</a></h3><p>Your age in years, months and days.</p></article>
+      <article class="tool"><h3><a href="currency-rates">Currency rates today</a></h3><p>Dollar, riyal and euro against the Egyptian pound.</p></article>
+      <article class="tool"><h3><a href="vat-calculator">VAT calculator</a></h3><p>Tax amount and total after adding it.</p></article>
+      <article class="tool"><h3><a href="loan-calculator">Loan calculator</a></h3><p>Monthly instalment and total interest.</p></article>
+      <article class="tool"><h3><a href="landed-cost">Import cost calculator</a></h3><p>Duty, shipping and the final landed cost.</p></article>
+      <article class="tool"><h3><a href="percentage">Percentage calculator</a></h3><p>Increases, decreases and a share of a number.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="row"><a href="https://toolsystore.vercel.app/">Digital tools store · every tool and service in one place</a></div>
+  <div class="row"><a href="../about">About ToolsyFree</a> | <a href="../privacy">Privacy</a> | <a href="../guides">Guides</a> | <a href="../articles">Articles</a></div>
+  <div class="row"><a href="https://tabibibooking-tech.github.io/Kalemati/">Kalemati — Arabic text tools</a> | <a href="https://tabibibooking-tech.github.io/Alif/">Alif — learn the Arabic letters</a></div>
+  <div>© <span id="year"></span> ToolsyFree — free tools for everyone</div>
+</footer>
+
+<script src="../../assets/app.js" defer></script>
+<script src="../../assets/tools/en/salary-net.js" defer></script>
+<script src="../../assets/hits.js" defer></script>
+<script data-goatcounter="https://mimoprojects-toolsyfree.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
