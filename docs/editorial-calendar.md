@@ -1,6 +1,6 @@
 # Articles: rhythm and the queue
 
-**الخلاصة بالعربية:** مقالان كل أسبوع، الثلاثاء والجمعة، من 450 إلى 700 كلمة، كل مقال يبدأ من مشكلة حقيقية وينتهي بأداة. نُشرت الدفعة الأولى (8 مقالات) في `/articles/`. الجدول أدناه يحتوي 18 عنواناً قادماً بعد الدفعة الرابعة.
+**الخلاصة بالعربية:** مقالان كل أسبوع، الثلاثاء والجمعة، من 450 إلى 700 كلمة، كل مقال يبدأ من مشكلة حقيقية وينتهي بأداة. نُشرت الدفعة الأولى (8 مقالات) في `/articles/`. الجدول أدناه يحتوي 16 عنواناً قادماً بعد الدفعة الخامسة.
 
 ## The rhythm
 
@@ -58,6 +58,15 @@ English twins in `/en/articles/`. Both articles carry a "مقالات مرتبط
 
 English twins in `/en/articles/` (`scan-images-one-pdf.html`, `cv-pages-order.html`). Sitemap 87 to 91.
 
+### Published (batch five, 2027-01-02)
+
+| Date | Article | Tool | Query it aims at |
+|---|---|---|---|
+| 2027-01-02 | `qr-code-business-card.html` | QR code | رمز QR لكارت العمل |
+| 2027-01-02 | `qr-code-not-opening.html` | QR code | رمز QR لا يفتح |
+
+Arabic only, like batch one: the QR pair has no English twin yet. Sitemap 97 to 99.
+
 Queue note: the password-protected PDF item is deferred. Advice for stripping protection from a file is a bypass recommendation we do not want to publish; it can come back only as "the portal wants an unlocked PDF" limited to files you own, and only if it can be written without telling anyone how to open a file that is not theirs.
 
 ## The next 20
@@ -70,8 +79,8 @@ Queue note: the password-protected PDF item is deferred. Advice for stripping pr
 
 **Weeks 5–8 (QR and everyday calculations)**
 
-4. رمز QR لكارت العمل: حجمه وأين تضعه — QR
-5. رمز QR لا يفتح: سبعة أسباب وحل كل واحد — QR
+4. ~~رمز QR لكارت العمل: حجمه وأين تضعه~~ — نُشر 2027-01-02
+5. ~~رمز QR لا يفتح: سبعة أسباب وحل كل واحد~~ — نُشر 2027-01-02
 6. رمز QR على منتج: رابط ضمان أو شرح بدون طباعة جديدة — QR
 7. حساب الضريبة على فاتورة: الترتيب الصحيح للخصم والضريبة — percentage
 8. نسبة الإنجاز في مشروع: كيف تحسبها من الأرقام المتاحة — percentage
